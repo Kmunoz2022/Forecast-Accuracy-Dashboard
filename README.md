@@ -4,7 +4,7 @@ This project compares daily temperature forecasts at the eight stations used by
 Kalshi’s high and low temperature markets. Scheduled workflows capture forecasts
 and verify them against observed temperatures or contract settlements. A separate
 historical evaluation tests forecast models and can download Kalshi price snapshots
-on demand for comparison. The dashboard is planned.
+on demand for comparison. A Streamlit dashboard presents the published reports.
 
 ## Latest reports
 
@@ -18,6 +18,32 @@ file also contains station-level scores and sample counts.
 | --- | --- | --- |
 | Daily weather | [Summary](data/verification/daily/summary.md) | [Accuracy](data/verification/daily/accuracy.json) |
 | Market openings | [Summary](data/verification/market/summary.md) | [Accuracy](data/verification/market/accuracy.json) |
+
+## Run the dashboard
+
+From the repository root, install the app dependencies once and start Streamlit:
+
+```shell
+python -m pip install -r requirements-app.txt
+streamlit run streamlit_app.py
+```
+
+The **Provider accuracy** page reads the published reports in `data/verification/`. It
+ranks providers by capture window, temperature and station, shows per-station error and
+bias heatmaps, and tracks collection health and workflow runs. Pull the latest commits
+and click **Reload files** to pick up new reports. Like the reports, this page shows
+aggregate scores only.
+
+The **Forecast model** page presents the models in `src/forecast_model/`. Pick a model
+(Ridge regression or gradient boosting), an uncertainty (Model 3 or a fixed σ per city),
+a prediction cutoff and a temperature in the sidebar. Then pick a station and a test-period
+date. The page shows that day's source forecasts and feature pipeline, then the
+prediction, its 80% range and bracket probabilities. It uses the settled Kalshi brackets
+when that event is on file and marks the bracket that settled. Below that are the test
+period scores against single sources and baselines, error by city, uncertainty
+calibration and the candidates compared on validation. The page trains from
+`data/history/dataset.csv` the same way `src/evaluate_models.py` does. The first load of
+each model takes a few seconds, and the result is cached after that.
 
 ## Generate a report offline
 

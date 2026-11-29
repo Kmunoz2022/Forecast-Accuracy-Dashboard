@@ -309,14 +309,17 @@ def kind_sorted(runs):
     return sorted(runs, key=lambda r: (r["collector_started_at_utc"], r["kind"]))
 
 
+PROVIDER_NAMES = {"meteosource": "Meteosource", "nws": "NWS", "open_meteo": "Open-Meteo",
+                  "openweathermap": "OpenWeather", "pirate_weather": "Pirate Weather",
+                  "tomorrow_io": "Tomorrow.io", "visual_crossing": "Visual Crossing", "weatherbit": "Weatherbit"}
+CAPTURE_WINDOWS = {"daily_before_schedule": "Early daily forecasts", "daily_scheduled": "On-time daily forecasts",
+                   "daily_late": "Late daily forecasts", "market_near_open": "Near-opening market forecasts",
+                   "market_late": "Late market forecasts"}
+
+
 def provider_comparisons(accuracy):
     """Render the published all-station groups without pooling or rescoring them."""
-    names = {"meteosource": "Meteosource", "nws": "NWS", "open_meteo": "Open-Meteo",
-             "openweathermap": "OpenWeather", "pirate_weather": "Pirate Weather",
-             "tomorrow_io": "Tomorrow.io", "visual_crossing": "Visual Crossing", "weatherbit": "Weatherbit"}
-    windows = {"daily_before_schedule": "Early daily forecasts", "daily_scheduled": "On-time daily forecasts",
-               "daily_late": "Late daily forecasts", "market_near_open": "Near-opening market forecasts",
-               "market_late": "Late market forecasts"}
+    names, windows = PROVIDER_NAMES, CAPTURE_WINDOWS
     lines = ["", "## Provider accuracy across stations", ""]
     if accuracy["excluded_providers"]:
         excluded = [names.get(p, p) for p in accuracy["excluded_providers"]]
