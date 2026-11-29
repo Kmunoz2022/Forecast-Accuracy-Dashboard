@@ -18,7 +18,7 @@
   },
   "comparison_tolerance_seconds": 600,
   "excluded_providers": [],
-  "generated_at_utc": "2026-11-28T21:31:57Z",
+  "generated_at_utc": "2026-11-29T01:59:47Z",
   "groups": [
     {
       "candidate_cases": 88,
@@ -1137,7 +1137,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 200,
+      "candidate_cases": 192,
       "capture_time_mismatch_cases": 18,
       "cohort": "market_late",
       "common_cases": 113,
@@ -1186,7 +1186,7 @@
           "within_2f": 0.4867
         }
       ],
-      "missing_provider_cases": 69,
+      "missing_provider_cases": 61,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1199,7 +1199,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 4,
       "cohort": "market_late",
       "common_cases": 12,
@@ -1248,7 +1248,7 @@
           "within_2f": 0.5
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1261,7 +1261,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 4,
       "cohort": "market_late",
       "common_cases": 12,
@@ -1310,7 +1310,7 @@
           "within_2f": 0.3333
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1323,7 +1323,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 1,
       "cohort": "market_late",
       "common_cases": 15,
@@ -1372,7 +1372,7 @@
           "within_2f": 0.4
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1385,7 +1385,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 2,
       "cohort": "market_late",
       "common_cases": 15,
@@ -1434,7 +1434,7 @@
           "within_2f": 0.6
         }
       ],
-      "missing_provider_cases": 8,
+      "missing_provider_cases": 7,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1447,7 +1447,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 1,
       "cohort": "market_late",
       "common_cases": 15,
@@ -1496,7 +1496,7 @@
           "within_2f": 0.4667
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1509,7 +1509,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 2,
       "cohort": "market_late",
       "common_cases": 14,
@@ -1558,7 +1558,7 @@
           "within_2f": 0.5714
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1571,7 +1571,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 2,
       "cohort": "market_late",
       "common_cases": 15,
@@ -1620,7 +1620,7 @@
           "within_2f": 0.6
         }
       ],
-      "missing_provider_cases": 8,
+      "missing_provider_cases": 7,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1633,7 +1633,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 2,
       "cohort": "market_late",
       "common_cases": 15,
@@ -1682,7 +1682,7 @@
           "within_2f": 0.4
         }
       ],
-      "missing_provider_cases": 8,
+      "missing_provider_cases": 7,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1695,7 +1695,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 199,
+      "candidate_cases": 191,
       "capture_time_mismatch_cases": 18,
       "cohort": "market_late",
       "common_cases": 112,
@@ -1744,7 +1744,7 @@
           "within_2f": 0.5714
         }
       ],
-      "missing_provider_cases": 69,
+      "missing_provider_cases": 61,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1757,7 +1757,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 4,
       "cohort": "market_late",
       "common_cases": 12,
@@ -1806,7 +1806,7 @@
           "within_2f": 0.4167
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1819,7 +1819,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 4,
       "cohort": "market_late",
       "common_cases": 12,
@@ -1868,7 +1868,7 @@
           "within_2f": 0.75
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1881,7 +1881,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 1,
       "cohort": "market_late",
       "common_cases": 15,
@@ -1930,7 +1930,7 @@
           "within_2f": 0.6
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -1943,7 +1943,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 2,
       "cohort": "market_late",
       "common_cases": 15,
@@ -1992,7 +1992,7 @@
           "within_2f": 0.7333
         }
       ],
-      "missing_provider_cases": 8,
+      "missing_provider_cases": 7,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -2005,7 +2005,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 1,
       "cohort": "market_late",
       "common_cases": 15,
@@ -2054,7 +2054,7 @@
           "within_2f": 0.8
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -2067,7 +2067,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 2,
       "cohort": "market_late",
       "common_cases": 14,
@@ -2116,7 +2116,7 @@
           "within_2f": 0.4286
         }
       ],
-      "missing_provider_cases": 9,
+      "missing_provider_cases": 8,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -2129,7 +2129,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 24,
+      "candidate_cases": 23,
       "capture_time_mismatch_cases": 2,
       "cohort": "market_late",
       "common_cases": 14,
@@ -2178,7 +2178,7 @@
           "within_2f": 0.2857
         }
       ],
-      "missing_provider_cases": 8,
+      "missing_provider_cases": 7,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -2191,7 +2191,7 @@
       "status": "scored"
     },
     {
-      "candidate_cases": 25,
+      "candidate_cases": 24,
       "capture_time_mismatch_cases": 2,
       "cohort": "market_late",
       "common_cases": 15,
@@ -2240,7 +2240,7 @@
           "within_2f": 0.5333
         }
       ],
-      "missing_provider_cases": 8,
+      "missing_provider_cases": 7,
       "outcome_source": "kalshi_settlement:The Weather Company",
       "providers": [
         "nws",
@@ -3374,11 +3374,11 @@
   "near_open_coverage": {
     "metrics": {
       "high": {
-        "expected_station_days": 240,
+        "expected_station_days": 232,
         "qualified_station_days": 0
       },
       "low": {
-        "expected_station_days": 240,
+        "expected_station_days": 232,
         "qualified_station_days": 0
       }
     },
