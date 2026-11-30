@@ -18,6 +18,7 @@ if pd is not None:
     from scipy import stats
     from sklearn.base import BaseEstimator
 
+    from forecast_model.contribution import feature_groups, paired_bootstrap
     from forecast_model.data import CUTOFFS, START, TEST_START, VAL_START, split
     from forecast_model.evaluation import score
     from forecast_model.features import build_features, uncertainty_features
@@ -109,6 +110,37 @@ class ScoringTests(unittest.TestCase):
         table, _ = score(methods, actual, pd.Series(["nyc_central_park"] * 4))
         self.assertEqual(set(table.n), {3})  # the day "gappy" missed is dropped for both
         self.assertAlmostEqual(table.set_index("method").loc["complete", "mae"], (0 + 2 + 3) / 3)
+
+
+@unittest.skipIf(pd is None, "analysis packages not installed")
+class ContributionTests(unittest.TestCase):
+    def test_every_feature_is_in_exactly_one_group(self):
+        for metric in ("high", "low"):
+            df = synthetic().rename(columns=lambda c: c.replace("_high_f", f"_{metric}_f"))
+            _, features = build_features(df, metric, CUTOFF)
+            grouped = [f for g in feature_groups(features, CUTOFF, metric).values() for f in g]
+            self.assertEqual(sorted(grouped), sorted(features))
+
+    def test_identical_methods_are_not_significant(self):
+        dates = pd.Series(pd.date_range("2026-01-05", periods=140).strftime("%Y-%m-%d"))  # a Monday
+        error = pd.Series(np.random.default_rng(3).normal(0, 2, 140))
+        s = paired_bootstrap(error, error.copy(), dates, draws=2000)
+        self.assertEqual((s["improvement"], s["ci_low"], s["ci_high"]), (0.0, 0.0, 0.0))
+        self.assertEqual(s["p_value"], 1.0)
+        self.assertEqual(s["weeks"], 20)
+
+    def test_clearly_better_method_is_significant_and_noise_is_not(self):
+        rng = np.random.default_rng(4)
+        dates = pd.Series(pd.date_range("2026-01-01", periods=300).strftime("%Y-%m-%d"))
+        worse = pd.Series(rng.normal(0, 2, 300))
+        better = worse * 0.8                       # always 20% smaller error
+        noisy = worse + rng.normal(0, 0.5, 300)    # no systematic difference
+        s = paired_bootstrap(better, worse, dates, draws=2000)
+        self.assertGreater(s["ci_low"], 0)
+        self.assertLess(s["p_value"], 0.01)
+        self.assertAlmostEqual(s["improvement"], 0.2 * worse.abs().mean())
+        self.assertLess(paired_bootstrap(noisy, noisy.sample(frac=1, random_state=0).set_axis(noisy.index),
+                                         dates, draws=2000)["ci_low"], 0)
 
 
 @unittest.skipIf(pd is None, "analysis packages not installed")

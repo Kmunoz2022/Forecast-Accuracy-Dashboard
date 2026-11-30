@@ -66,6 +66,20 @@ def method_errors(table: pd.DataFrame, title: str, path: Path) -> None:
     _save(fig, path)
 
 
+def ablation(rows: pd.DataFrame, title: str, path: Path) -> None:
+    """How much test error rises when each feature group is removed."""
+    rows = rows[rows["change"] != 0].sort_values("change")
+    fig, ax = plt.subplots(figsize=(9, 4.5))
+    ax.barh(rows["removed"], rows["change"], color=[ACCENT if c > 0 else BASE for c in rows["change"]])
+    ax.axvline(0, color="#555", lw=1)
+    ax.set_xlabel("Error increase when removed, °F (bigger = more useful)")
+    ax.set_title(title)
+    for y, v in enumerate(rows["change"]):
+        ax.text(v, y, f" {v:+.3f} ", va="center", ha="left" if v >= 0 else "right", fontsize=9)
+    ax.margins(x=0.25)
+    _save(fig, path)
+
+
 def calibration(m: pd.DataFrame, series: list[tuple[str, str, str]], title: str, path: Path) -> None:
     """Reliability diagram for bracket probabilities; `series` holds (column, label, color)."""
     fig, ax = plt.subplots(figsize=(5.5, 5))

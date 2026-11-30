@@ -9,6 +9,8 @@ For each cutoff:
 2. Tunes Ridge regression and gradient boosting on the validation period, then
    refits each on train + validation and predicts the test period once.
 3. Scores every method on the same station-days against single sources and baselines.
+   What ML adds: Ridge is retrained without each feature group (ablation), and ML's
+   lead over the simple methods is tested with a paired bootstrap over weeks.
 4. Model 3: learns a per-day uncertainty around each model's prediction and scores it
    against the fixed per-city uncertainty, on test days and on every settled Kalshi
    bracket (no prices needed).
@@ -27,8 +29,9 @@ from pathlib import Path
 import pandas as pd
 
 from forecast_model import markets, plots
-from forecast_model.data import CITY, CUTOFFS, TEST_START, VAL_START, Cutoff, load_dataset, split
-from forecast_model.evaluation import baselines, climatology, score
+from forecast_model.contribution import ablation, feature_groups, paired_bootstrap
+from forecast_model.data import CITY, CUTOFFS, TEST_START, VAL_START, Cutoff, label, load_dataset, split
+from forecast_model.evaluation import baselines, climatology, common_days, score
 from forecast_model.features import build_features, target_column, uncertainty_features
 from forecast_model.models import FittedFamily, candidates, fit_family
 from forecast_model.uncertainty import FittedSigma, fit_sigma, prob_scores
@@ -55,6 +58,10 @@ def evaluate_metric(raw: pd.DataFrame, metric: str, cutoff: Cutoff, history_dir:
     methods = {FAMILY_LABELS[f]: fit.test_pred for f, fit in fitted.items()}
     methods.update(baselines(test, metric, cutoff, climatology(pd.concat([train, val]), target)))
     table, per_city = score(methods, test[target], test["station_id"])
+    contribution = evaluate_contribution(features, cutoff, metric, target, train, val, test, methods)
+    plots.ablation(pd.DataFrame(contribution["ablation"]),
+                   f"What each feature group adds\nRidge, daily {metric}, {cutoff.name} cutoff",
+                   figures / f"ablation_{metric}.png")
 
     if metric == "high":
         history = pd.concat([train, val])
@@ -73,8 +80,26 @@ def evaluate_metric(raw: pd.DataFrame, metric: str, cutoff: Cutoff, history_dir:
               "sigma": {f: fit.sigma for f, fit in fitted.items()},
               "uncertainty": evaluate_uncertainty(test, target, metric, cutoff, fitted, sigma3,
                                                   history_dir, figures),
+              "contribution": contribution,
               "sizes": {"train": len(train), "val": len(val), "test": len(test)}}
     return result, predictions
+
+
+def evaluate_contribution(features: list[str], cutoff: Cutoff, metric: str, target: str, train: pd.DataFrame,
+                          val: pd.DataFrame, test: pd.DataFrame, methods: dict[str, pd.Series]) -> dict:
+    """What ML adds: which feature groups matter, and whether ML's lead over the simple
+    methods is larger than chance, on the same station-days as the error table."""
+    keep = common_days(methods) & test[target].notna()
+    actual, dates = test.loc[keep, target], test.loc[keep, "date"]
+    comparisons = [(FAMILY_LABELS["ridge"], "Average, bias-corrected (30d)"),
+                   (FAMILY_LABELS["boost"], "Average, bias-corrected (30d)"),
+                   (FAMILY_LABELS["ridge"], FAMILY_LABELS["boost"]),
+                   (FAMILY_LABELS["ridge"], label(cutoff.sources[0]))]
+    groups = feature_groups(features, cutoff, metric)
+    return {"ablation": ablation(features, groups, target, train, val, test, keep).to_dict("records"),
+            "significance": [{"a": a, "b": b, **paired_bootstrap(methods[a][keep] - actual,
+                                                                 methods[b][keep] - actual, dates)}
+                             for a, b in comparisons]}
 
 
 def evaluate_uncertainty(test: pd.DataFrame, target: str, metric: str, cutoff: Cutoff,
@@ -173,6 +198,7 @@ def print_report(report: dict) -> None:
             print(f"{row['method']:32} MAE {row['mae']:.2f}  bias {row['bias']:+.2f}  "
                   f"exact {row['exact']:.0%}  within 1°F {row['within_1f']:.0%}")
         print_uncertainty(report[name]["uncertainty"])
+        print_contribution(report[name]["contribution"])
     kalshi = report["kalshi_high"]
     if kalshi:
         print(f"\n== Kalshi daily highs: {kalshi['events']} days, {len(kalshi['cities'])} cities ==")
@@ -201,6 +227,16 @@ def print_uncertainty(u: dict) -> None:
             print(f"{family:5} log loss {fixed['log_loss']:.3f} -> {m3['log_loss']:.3f}  "
                   f"brier {fixed['brier']:.4f} -> {m3['brier']:.4f}  "
                   f"picked winner {fixed['top_bracket_hit_rate']:.1%} -> {m3['top_bracket_hit_rate']:.1%}")
+
+
+def print_contribution(c: dict) -> None:
+    print("-- What ML adds: Ridge retrained without each feature group (test MAE, °F) --")
+    for row in c["ablation"]:
+        print(f"{row['removed']:52} MAE {row['mae']:.3f}  ({row['change']:+.3f})")
+    print("-- Is the difference real? Paired bootstrap over weeks (positive = first method better) --")
+    for s in c["significance"]:
+        print(f"{s['a']} vs {s['b']}: {s['improvement']:+.3f}°F  95% CI [{s['ci_low']:+.3f}, "
+              f"{s['ci_high']:+.3f}]  p = {s['p_value']:.3f}  ({s['weeks']} weeks)")
 
 
 def main() -> int:
