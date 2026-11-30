@@ -38,6 +38,7 @@ learning and evaluates the result:
 | `models.py` | Ridge regression and gradient boosting, tuned on validation, refit, then scored on test once |
 | `uncertainty.py` | Model 3: a per-day forecast uncertainty and tail shape, learned from out-of-fold errors |
 | `evaluation.py` | Baselines (each source, averages, persistence, climatology) and the error table |
+| `contribution.py` | What ML adds: feature-group ablation and paired bootstrap tests between methods |
 | `markets.py` | Bracket probabilities from forecasts; scoring against settled brackets and Kalshi prices, paper trading, market/model blend |
 | `plots.py` | Report figures |
 
@@ -47,6 +48,12 @@ recent error in that city, and season, instead of using one value per city. It l
 from the mean model's errors on days held out of its training (contiguous time blocks,
 with a 32-day gap after each held-out block) and chooses a normal or Student-t tail on
 validation. It is scored against every settled 2026 bracket, which needs no prices.
+
+To show what machine learning adds, Ridge is retuned and refit without each feature
+group in turn, and its test error is compared with the full model's. Trailing bias and
+bias-corrected forecasts are removed together because either one can recover the other.
+Differences between methods are tested with a paired bootstrap that resamples whole
+weeks of station-days, since errors on nearby days and across cities are correlated.
 
 Every result is computed at two prediction cutoffs, each using only what was
 published by then:
