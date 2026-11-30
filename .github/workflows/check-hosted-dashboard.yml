@@ -1,0 +1,36 @@
+name: Verify hosted dashboard
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/check-hosted-dashboard.yml", ".github/scripts/check_hosted_dashboard.py", "streamlit_app.py", "app_pages/**"]
+  workflow_run:
+    workflows: ["Collect daily weather data"]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Verify published scores and model output
+        run: |
+          for attempt in 1 2 3; do
+            python .github/scripts/check_hosted_dashboard.py && exit 0
+            if [ "$attempt" -lt 3 ]; then sleep 30; fi
+          done
+          exit 1

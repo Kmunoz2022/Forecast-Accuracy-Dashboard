@@ -1,5 +1,7 @@
 # Forecast Accuracy Dashboard
 
+[Open the live dashboard](https://forecastaccuracydashboard.streamlit.app/)
+
 This project compares daily temperature forecasts at the eight stations used by
 Kalshi’s high and low temperature markets. Scheduled workflows capture forecasts
 and verify them against observed temperatures or contract settlements. A separate
