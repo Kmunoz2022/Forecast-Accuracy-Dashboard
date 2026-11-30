@@ -3,7 +3,7 @@ name: Verify hosted dashboard
 on:
   push:
     branches: [main]
-    paths: [".github/workflows/check-hosted-dashboard.yml", ".github/scripts/check_hosted_dashboard.py", "streamlit_app.py", "app_pages/**"]
+    paths: [".github/workflows/check-hosted-dashboard.yml", ".github/scripts/check_hosted_dashboard.py", "streamlit_app.py", "app_pages/**", "static/**", ".streamlit/**", "requirements*.txt"]
   workflow_run:
     workflows: ["Collect daily weather data"]
     branches: [main]

@@ -1,0 +1,235 @@
+/* App-owned container keys keep presentation separate from Streamlit's generated classes. */
+[data-testid="stMain"] { scroll-padding-top: 4rem; }
+[data-testid="stMainBlockContainer"] {
+    max-width: 89rem;
+    padding: 3.45rem clamp(1rem, 4vw, 4rem) 3.5rem;
+}
+
+.st-key-masthead {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content max-content;
+    align-items: center;
+    column-gap: 0.35rem;
+    row-gap: 0.5rem;
+    padding: 0.55rem 0 0.85rem;
+    border-bottom: 1px solid #ccd9d5;
+}
+
+.st-key-wordmark p {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font: 700 1.3rem/1.25 "Bricolage Grotesque", sans-serif;
+    letter-spacing: -0.045em;
+}
+
+.st-key-wordmark p > span:first-child {
+    border-radius: 0.55rem;
+    padding: 0.4rem;
+    color: #f4fffb;
+    background: #11665f;
+    font-size: 1.45rem;
+    line-height: 1;
+}
+
+.st-key-masthead [data-testid="stPageLink-NavLink"] {
+    padding: 0.48rem 0.8rem;
+    border-radius: 0.55rem;
+    font-weight: 600;
+}
+
+.st-key-masthead .st-key-nav_current [data-testid="stPageLink-NavLink"] {
+    background: #d9eae4;
+    color: #074d48;
+}
+
+.st-key-report_hero, .st-key-model_hero {
+    overflow: hidden;
+    justify-content: center;
+    gap: 1rem;
+    min-height: 12rem;
+    padding: 1.6rem clamp(1.3rem, 3vw, 2.8rem);
+    border-radius: 1rem;
+    background-color: #0c3038;
+    background-image: linear-gradient(90deg, rgba(4, 28, 35, 0.93) 0%, rgba(4, 28, 35, 0.78) 35%, rgba(4, 28, 35, 0.04) 78%), url("./app/static/weather-front.jpg");
+    background-size: cover;
+    background-position: center 65%;
+    color: #fff;
+}
+
+.st-key-model_hero { background-position: center 38%; }
+
+:is(.st-key-report_hero, .st-key-model_hero) h1 {
+    color: #fff;
+    font-size: clamp(2.15rem, 4.1vw, 3.7rem);
+    line-height: 1.04;
+    letter-spacing: -0.045em;
+    font-weight: 650;
+    padding: 0;
+}
+
+:is(.st-key-report_hero, .st-key-model_hero) p {
+    color: #eff8f6;
+    max-width: 34rem;
+    line-height: 1.45;
+}
+
+:is(.st-key-report_hero, .st-key-model_hero) [data-testid="stCaptionContainer"] p {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0.1rem 0;
+    color: #c1f0df;
+    font-weight: 700;
+    font-size: 0.73rem;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+}
+
+:is(.st-key-report_hero, .st-key-model_hero) [data-testid="stCaptionContainer"] p::before {
+    content: "";
+    width: 1.6rem;
+    height: 2px;
+    background: #8edec1;
+}
+
+[data-testid="stCaptionContainer"] { opacity: 1; color: #516669; }
+.st-key-publication {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: center;
+}
+:is(.st-key-masthead, .st-key-publication) > [data-testid="stLayoutWrapper"] { min-width: 0; }
+.st-key-publication [data-testid="stCaptionContainer"] { color: #40595b; }
+
+[data-testid="stMain"] h2 { letter-spacing: -0.04em; }
+[data-testid="stMain"] h3 { letter-spacing: -0.03em; font-size: 1.28rem; }
+[data-testid="stMain"] [data-testid="stMetricValue"] {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: clamp(1.55rem, 2.3vw, 2.25rem);
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.045em;
+}
+[data-testid="stMetricValue"] > div { white-space: normal; line-height: 1.1; }
+[data-testid="stMetricLabel"] p { font-size: 0.83rem; font-weight: 600; }
+
+.st-key-rank_metrics div[data-testid="stMetric"],
+.st-key-eval_metrics div[data-testid="stMetric"],
+.st-key-health_metrics div[data-testid="stMetric"] {
+    background: #fff;
+    height: 100%;
+    min-height: 6rem;
+    border: 1px solid #d3deda;
+    border-radius: 0.8rem;
+    padding: 1rem 1.05rem;
+}
+
+:is(.st-key-rank_metrics,.st-key-eval_metrics) [data-testid="stColumn"]:first-child [data-testid="stMetric"] {
+    background: #10494a;
+    border-color: #10494a;
+}
+:is(.st-key-rank_metrics,.st-key-eval_metrics) [data-testid="stColumn"]:first-child [data-testid="stMetric"] :is(p, [data-testid="stMetricValue"]) {
+    color: #f3fffa;
+}
+
+:is(.st-key-error_panel, .st-key-bias_panel, .st-key-station_error, .st-key-station_bias,
+    .st-key-brackets_panel, .st-key-input_panel, .st-key-method_panel, .st-key-city_panel,
+    .st-key-prediction_panel, .st-key-health_chart) {
+    background-color: #fff;
+    border: 1px solid #d3deda;
+    border-radius: 0.9rem;
+    padding: clamp(0.85rem, 1.7vw, 1.4rem);
+    gap: 0.55rem;
+}
+
+.st-key-rank_filters, .st-key-model_filters, .st-key-station_filters, .st-key-case_filters {
+    padding: 0.85rem 1rem;
+    background-color: #eef2ee;
+    border-radius: 0.75rem;
+}
+
+:is(.st-key-rank_metric, .st-key-station_metric, .st-key-model_metric) [role="radiogroup"] {
+    gap: 0.15rem;
+    flex-wrap: nowrap;
+}
+:is(.st-key-rank_metric, .st-key-station_metric, .st-key-model_metric) [role="radiogroup"] label {
+    margin: 0;
+    padding: 0.32rem 0.33rem;
+    width: max-content;
+    flex: 0 0 auto;
+    white-space: nowrap;
+    border: 1px solid transparent;
+    border-radius: 0.4rem;
+}
+:is(.st-key-rank_metric, .st-key-station_metric, .st-key-model_metric) [role="radiogroup"] p {
+    white-space: nowrap;
+}
+:is(.st-key-rank_metric, .st-key-station_metric, .st-key-model_metric) label:has(input:checked) {
+    background-color: #d8e9e3;
+    border-color: #83ada4;
+}
+
+[data-testid="stMain"] [role="tablist"] { gap: clamp(0.6rem, 2vw, 2rem); }
+[data-testid="stMain"] [role="tab"] p { font-weight: 650; }
+
+@media (max-width: 700px) {
+    [data-testid="stMainBlockContainer"] { padding: 3.1rem 1rem 2rem; }
+    .st-key-wordmark strong {
+        position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+    }
+    .st-key-masthead { grid-template-columns: auto auto auto; justify-content: start; }
+    .st-key-masthead [data-testid="stPageLink-NavLink"] > span:has([data-testid="stIconMaterial"]) { display: none; }
+    .st-key-wordmark p { gap: 0; }
+    .st-key-masthead { padding-bottom: 0.45rem; }
+    .st-key-masthead [data-testid="stPageLink-NavLink"] { padding: 0.38rem 0.6rem; min-width: 0; }
+    .st-key-report_hero, .st-key-model_hero {
+        min-height: 9rem;
+        background-position: 66% 60%;
+        background-image: linear-gradient(90deg, rgba(4, 28, 35, 0.93), rgba(4, 28, 35, 0.45)), url("./app/static/weather-front.jpg");
+        padding: 1.25rem;
+    }
+    :is(.st-key-rank_metrics,.st-key-eval_metrics,.st-key-health_metrics,.st-key-model_filters,.st-key-case_filters) [data-testid="stHorizontalBlock"] {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.6rem;
+    }
+    :is(.st-key-rank_metrics,.st-key-eval_metrics,.st-key-health_metrics,.st-key-model_filters,.st-key-case_filters) [data-testid="stColumn"] {
+        min-width: 0;
+        width: 100%;
+    }
+    .st-key-publication { gap: 0.3rem; }
+    .st-key-rank_filters [data-testid="stHorizontalBlock"],
+    .st-key-station_filters [data-testid="stHorizontalBlock"] {
+        display: grid;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+        gap: 0.45rem 0.7rem;
+    }
+    .st-key-rank_filters [data-testid="stColumn"],
+    .st-key-station_filters [data-testid="stColumn"] { width: 100%; min-width: 0; }
+    .st-key-rank_filters [data-testid="stColumn"]:last-child { grid-column: 1 / -1; }
+    .st-key-prediction_metrics [data-testid="stHorizontalBlock"] {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.3rem;
+    }
+    .st-key-prediction_metrics [data-testid="stColumn"] { width: 100%; min-width: 0; }
+    .st-key-prediction_metrics [data-testid="stMetricValue"] { font-size: 1.5rem; }
+    [data-testid="stMetricLabel"] p, [data-testid="stMetricLabel"] [data-testid="stMarkdownContainer"] {
+        white-space: normal;
+        overflow: visible;
+    }
+    .st-key-rank_metrics div[data-testid="stMetric"] { min-height: 5rem; padding: 0.7rem; }
+}
+
+@media (max-width: 360px) {
+    :is(.st-key-rank_filters,.st-key-station_filters) [data-testid="stHorizontalBlock"] {
+        grid-template-columns: minmax(0, 1fr) 7.5rem;
+    }
+    .st-key-masthead [data-testid="stPageLink-NavLink"] { padding-inline: 0.3rem; }
+    .st-key-masthead [data-testid="stPageLink-NavLink"] p { font-size: 0.84rem; }
+    [data-testid="stMain"] [role="tab"] p { font-size: 0.8rem; }
+}
+
+.st-key-site_footer { gap: 0.5rem 1.6rem; }
+.st-key-site_footer a { font-size: 0.85rem; }

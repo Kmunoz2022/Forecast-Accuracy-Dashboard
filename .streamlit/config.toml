@@ -1,6 +1,37 @@
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "viewer"
+
 [theme]
 base = "light"
-primaryColor = "#257de0"
+primaryColor = "#08746e"
+backgroundColor = "#f7f8f5"
+secondaryBackgroundColor = "#edf1ee"
+textColor = "#182f34"
+linkColor = "#006b65"
+borderColor = "#d3deda"
+dataframeHeaderBackgroundColor = "#eaf0ee"
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+font = "DM Sans, sans-serif"
+headingFont = "Bricolage Grotesque, sans-serif"
+headingFontWeights = [700, 650, 650]
+chartCategoricalColors = ["#08746e", "#b76329", "#496f91", "#78865d", "#835e85"]
+
+[[theme.fontFaces]]
+family = "DM Sans"
+url = "app/static/fonts/dmsans.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Bricolage Grotesque"
+url = "app/static/fonts/bricolagegrotesque.woff2"
+weight = "200 800"
+style = "normal"
 
 [browser]
 gatherUsageStats = false

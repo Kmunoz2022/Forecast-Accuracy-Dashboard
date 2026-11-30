@@ -1,5 +1,5 @@
 -r requirements-collection.txt
-streamlit>=1.50
+streamlit>=1.51
 pandas>=2.2
 altair>=5.4
 scikit-learn>=1.4

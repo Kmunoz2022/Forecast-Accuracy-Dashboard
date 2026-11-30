@@ -34,7 +34,7 @@ def check_ranking(browser):
                    and "Kalshi settlement from The Weather Company" in part)
     page = browser.new_page()
     page.goto(URL, wait_until="domcontentloaded")
-    app = app_frame(page, "Forecast Accuracy Dashboard")
+    app = app_frame(page, "Provider accuracy")
     generated = datetime.fromisoformat(report["generated_at_utc"]).strftime("%b %d, %Y %H:%M UTC")
     expect(app.get_by_text(f"Generated {generated}", exact=False).first).to_be_visible(timeout=15000)
     rank = app.get_by_role("tabpanel", name="Provider ranking")
@@ -47,7 +47,7 @@ def check_ranking(browser):
         top_row = next(line for line in section.splitlines() if line.startswith("| ") and
                        not line.startswith(("| Provider ", "| ---")))
         provider, mae, _bias = [cell.strip() for cell in top_row.strip("|").split("|")]
-        for label, value in (("Most accurate", provider), ("Its mean absolute error", f"{mae} °F"),
+        for label, value in (("Most accurate", provider), ("Lowest MAE", f"{mae} °F"),
                              ("Shared station-days", str(group["common_cases"]))):
             metric = rank.get_by_test_id("stMetric").filter(has=app.get_by_text(label, exact=True))
             expect(metric.get_by_test_id("stMetricValue")).to_have_text(value)
@@ -65,12 +65,12 @@ def check_model(browser):
     page.goto(URL + "forecast_model", wait_until="domcontentloaded")
     app = app_frame(page, "Prediction")
     expect(app.get_by_text("Predicted high", exact=True)).to_be_visible(timeout=30000)
-    probabilities = app.get_by_text("Bracket probabilities", exact=True)
-    expect(probabilities).to_be_visible()
-    expect(probabilities.locator("xpath=following::*[@data-testid='stVegaLiteChart'][1]")).to_be_visible()
+    for panel in (".st-key-prediction_panel", ".st-key-brackets_panel"):
+        chart = app.locator(panel).get_by_test_id("stVegaLiteChart")
+        expect(chart.locator("svg.marks, canvas").first).to_be_visible(timeout=30000)
     elapsed = time.monotonic() - start
     page.close()
-    return f"Prediction and bracket chart loaded for the default station and test date in {elapsed:.1f}s."
+    return f"Prediction interval and bracket chart loaded for the default station and test date in {elapsed:.1f}s."
 
 
 if __name__ == "__main__":

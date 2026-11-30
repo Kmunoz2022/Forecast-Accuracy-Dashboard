@@ -18,11 +18,11 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT / "src") not in sys.path:
     sys.path.insert(0, str(ROOT / "src"))
 
+from app_pages.presentation import COOL, INK, PALE, TEAL, WARM, report_header, show_chart, temperature_control  # noqa: E402
 from weather_pipeline.config import load_stations  # noqa: E402
 from weather_pipeline.live_report import CAPTURE_WINDOWS, PROVIDER_NAMES  # noqa: E402
 
 REPORTS = {"daily": "Daily weather workflow", "market": "Market openings workflow"}
-METRICS = {"high": "High", "low": "Low"}
 SOURCE_NAMES = {"noaa_ncei_daily_summaries": "NOAA NCEI Daily Summaries"}
 COLLECTION_STATUSES = {
     "saved": "Saved", "missing": "Missing", "request_failed": "Request failed",
@@ -31,11 +31,9 @@ COLLECTION_STATUSES = {
     "saved_archive_missing": "Saved, archive missing",
 }
 
-# Chart colors from the validated reference palette. The app pins Streamlit's light theme
-# (.streamlit/config.toml) because the browser's active theme isn't reliably known server-side.
-COLORS = {"ink": "#191919", "bar": "#257de0", "cold": "#1b64be", "warm": "#ec4647", "mid": "#efefef",
-          "seq": ["#cce3fd", "#0e3d7e"], "kinds": ["#257de0", "#f47230"],
-          "good": "#0aac23", "warning": "#fbb315", "serious": "#f18a59", "critical": "#dc3c3d"}
+COLORS = {"ink": INK, "bar": TEAL, "cold": COOL, "warm": WARM, "mid": "#f0f3ef",
+          "seq": ["#dfefea", "#145754"], "kinds": [TEAL, WARM],
+          "good": TEAL, "warning": "#bd8a3e", "serious": "#aa532d", "critical": "#a43948"}
 
 
 # ---------------------------------------------------------------------------
@@ -117,34 +115,39 @@ def mae_chart(df: pd.DataFrame, colors: dict) -> alt.Chart:
     order = df.sort_values("MAE (°F)")["Provider"].tolist()
     base = alt.Chart(df).encode(
         y=alt.Y("Provider:N", sort=order, title=None),
-        x=alt.X("MAE (°F):Q", title="Mean absolute error (°F) · lower is better",
-                scale=alt.Scale(domain=[0, float(df["MAE (°F)"].max()) * 1.15], nice=False)),
+        x=alt.X("MAE (°F):Q", title="Mean absolute error (°F)", axis=alt.Axis(tickCount=5),
+                scale=alt.Scale(domain=[0, max(1.0, float(df["MAE (°F)"].max()) * 1.22)], nice=False)),
         tooltip=["Provider", alt.Tooltip("MAE (°F):Q", format=".2f"),
                  alt.Tooltip("Bias (°F):Q", format="+.2f"), alt.Tooltip("Within 2°F:Q", format=".0%"),
                  "Cases"],
     )
-    bars = base.mark_bar(color=colors["bar"], cornerRadiusEnd=4, height={"band": 0.6})
+    bars = base.mark_bar(cornerRadiusEnd=3, height=15).encode(
+        color=alt.condition(alt.datum["MAE (°F)"] == float(df["MAE (°F)"].min()),
+                            alt.value(colors["bar"]), alt.value(PALE)))
     labels = base.mark_text(align="left", dx=6, color=colors["ink"]).encode(text=alt.Text("MAE (°F):Q", format=".2f"))
-    return (bars + labels).properties(height=46 * len(df) + 30)
+    return (bars + labels).properties(height=37 * len(df) + 12)
 
 
 def bias_chart(df: pd.DataFrame, colors: dict) -> alt.Chart:
-    limit = max(1.0, float(df["Bias (°F)"].abs().max()) * 1.3)
+    limit = max(1.0, float(df["Bias (°F)"].abs().max()) * 1.38)
     order = df.sort_values("MAE (°F)")["Provider"].tolist()
     base = alt.Chart(df).encode(
         y=alt.Y("Provider:N", sort=order, title=None),
         tooltip=["Provider", alt.Tooltip("Bias (°F):Q", format="+.2f"), "Cases"],
     )
-    rule = alt.Chart(pd.DataFrame({"x": [0]})).mark_rule(strokeWidth=1, opacity=0.5).encode(x="x:Q")
-    bars = base.mark_bar(cornerRadiusEnd=4, height={"band": 0.6}).encode(
-        x=alt.X("Bias (°F):Q", title="Signed bias (°F) · left = too cold, right = too warm",
+    rule = alt.Chart(pd.DataFrame({"x": [0]})).mark_rule(color="#536e70", strokeDash=[3, 3]).encode(x="x:Q")
+    bars = base.mark_bar(height=3).encode(
+        x=alt.X("Bias (°F):Q", title="Signed bias (°F)", axis=alt.Axis(tickCount=5),
                 scale=alt.Scale(domain=[-limit, limit])),
         color=alt.condition(alt.datum["Bias (°F)"] > 0, alt.value(colors["warm"]), alt.value(colors["cold"])),
     )
+    tips = base.mark_point(filled=True, size=68).encode(
+        x="Bias (°F):Q",
+        color=alt.condition(alt.datum["Bias (°F)"] > 0, alt.value(colors["warm"]), alt.value(colors["cold"])))
     text = dict(x="Bias (°F):Q", text=alt.Text("Bias (°F):Q", format="+.2f"))
-    warm = base.mark_text(align="left", dx=6, color=colors["ink"]).encode(**text).transform_filter(alt.datum["Bias (°F)"] > 0)
-    cold = base.mark_text(align="right", dx=-6, color=colors["ink"]).encode(**text).transform_filter(alt.datum["Bias (°F)"] <= 0)
-    return (rule + bars + warm + cold).properties(height=46 * len(df) + 30)
+    warm = base.mark_text(align="left", dx=10, color=colors["ink"]).encode(**text).transform_filter(alt.datum["Bias (°F)"] > 0)
+    cold = base.mark_text(align="right", dx=-10, color=colors["ink"]).encode(**text).transform_filter(alt.datum["Bias (°F)"] <= 0)
+    return (rule + bars + tips + warm + cold).properties(height=37 * len(df) + 12)
 
 
 def heatmap(df: pd.DataFrame, field: str, colors: dict, *, diverging: bool) -> alt.Chart:
@@ -157,22 +160,23 @@ def heatmap(df: pd.DataFrame, field: str, colors: dict, *, diverging: bool) -> a
     provider_order = (df.groupby("Provider")["MAE (°F)"].mean().sort_values().index.tolist())
     base = alt.Chart(df).encode(
         x=alt.X("Provider:N", sort=provider_order, title=None,
-                axis=alt.Axis(orient="top", labelAngle=-30, labelOverlap=False)),
-        y=alt.Y("station:N", title=None, axis=alt.Axis(labelLimit=220)),
+                axis=alt.Axis(orient="top", labelAngle=-50, labelOverlap=False)),
+        y=alt.Y("station:N", title=None, axis=alt.Axis(
+            labelExpr=r"width < 350 ? replace(datum.label, /.*\(([^)]+)\)$/, '$1') : datum.label")),
     )
     cells = base.mark_rect(stroke="transparent", strokeWidth=2, cornerRadius=3).encode(
-        color=alt.Color(f"{field}:Q", scale=scale, title=field),
+        color=alt.Color(f"{field}:Q", scale=scale, title=field,
+                        legend=alt.Legend(orient="bottom", gradientLength=110)),
         tooltip=["station", "Provider", alt.Tooltip(f"{field}:Q", format=fmt), "Cases"],
     )
     text = base.mark_text(fontSize=12).encode(
         text=alt.Text(f"{field}:Q", format=fmt),
-        # White text on the darkest third of the ramp, ink elsewhere.
-        color=alt.condition(
-            f"abs(datum['{field}']) > {0.6 * limit:.4f}" if diverging else
-            f"datum['{field}'] > {float(df[field].min() + 0.6 * (df[field].max() - df[field].min())):.4f}",
-            alt.value("#ffffff"), alt.value(colors["ink"])),
+        color=alt.condition(f"contrast(scale('color', datum['{field}']), 'white') > "
+                            f"contrast(scale('color', datum['{field}']), '#051517')",
+                            alt.value("white"), alt.value("#051517")),
     )
-    return (cells + text).properties(height=38 * df["station"].nunique() + 20)
+    return (cells + text).properties(height=38 * df["station"].nunique() + 55,
+                                     padding={"left": 0, "right": 12, "top": 0, "bottom": 0})
 
 
 # ---------------------------------------------------------------------------
@@ -188,35 +192,35 @@ for workflow, label in REPORTS.items():
         times = tuple((folder / name).stat().st_mtime_ns for name in ("accuracy.json", "health.json"))
         loaded[workflow] = load_report(folder, times)
     except (OSError, ValueError, KeyError, TypeError):
-        st.sidebar.warning(f"{label} report unavailable.")
+        st.warning(f"{label} report unavailable.")
 if not loaded:
     st.error("No readable published report is available.")
     st.stop()
 
 newest = max(loaded, key=lambda k: loaded[k][0]["generated_at_utc"])
 
-with st.sidebar:
-    st.header("Report")
-    kind = st.radio(
-        "Published by", list(loaded), index=list(loaded).index(newest),
-        format_func=lambda k: REPORTS[k] + (" (newest)" if k == newest else ""),
-        help="Each scheduled workflow publishes a full snapshot. They differ only in when they ran.",
-    )
+hero = st.container(key="report_hero")
+with st.container(key="publication", horizontal=True, vertical_alignment="center"):
+    metadata = st.container()
+    with st.container(key="report_actions"):
+        with st.popover("Reports", icon=":material/tune:"):
+            kind = st.radio("Published by", list(loaded), index=list(loaded).index(newest),
+                            format_func=lambda k: REPORTS[k] + (" (newest)" if k == newest else ""),
+                            help="Each workflow publishes a full snapshot of both daily and market forecasts.")
+            st.caption(f"Analysis status · {loaded[kind][0]['status']}")
+            if st.button("Reload files", icon=":material/refresh:", width="stretch"):
+                st.cache_data.clear()
+                st.rerun()
     accuracy, health = loaded[kind]
-    st.caption(f"Generated {utc_label(accuracy['generated_at_utc'])}  \n"
-               f"Lookback: {accuracy['lookback_days']} days  \n"
-               f"Analysis: {accuracy['status']}")
-    if accuracy["excluded_providers"]:
-        st.warning("Excluded providers: " + ", ".join(map(provider_name, accuracy["excluded_providers"])))
-    if accuracy["archive_problems"]:
-        st.warning(f"{len(accuracy['archive_problems'])} archive problems. See the Collection health tab.")
-    if st.button("Reload files", width="stretch"):
-        st.cache_data.clear()
-        st.rerun()
+    metadata.caption(f"Generated {utc_label(accuracy['generated_at_utc'])}")
 
-st.title("Forecast Accuracy Dashboard")
-st.caption("Next-day high/low temperature forecasts at the eight Kalshi settlement stations, "
-           "scored against the settlement value. Lower error is better; positive bias means too warm.")
+report_header(hero, context=f"{accuracy['lookback_days']}-day verification report",
+              title="Provider accuracy",
+              description="Track high and low forecast errors across eight U.S. stations.")
+if accuracy["excluded_providers"]:
+    st.warning("Excluded providers: " + ", ".join(map(provider_name, accuracy["excluded_providers"])))
+if accuracy["archive_problems"]:
+    st.warning(f"{len(accuracy['archive_problems'])} archive problems. See the Collection health tab.")
 
 if accuracy["ranking_status"] == "blocked_by_unreadable_archive":
     st.error("An unreadable public archive blocks fair comparison in this report.")
@@ -231,18 +235,18 @@ with tab_rank:
     else:
         cohorts = sorted(scores["cohort"].unique(), key=lambda c: list(CAPTURE_WINDOWS).index(c)
                          if c in CAPTURE_WINDOWS else 99)
-        c1, c2, c3 = st.columns([2, 1, 2])
-        cohort = c1.selectbox("Capture window", cohorts, format_func=window_name,
-                              help="When the forecast was captured relative to the schedule or the market opening.")
-        metric = c2.segmented_control("Temperature", list(METRICS), format_func=METRICS.get,
-                                      default="high", key="rank_metric") or "high"
-        names = station_names()
-        station_ids = [s for s in names if s in set(scores["station_id"])]
-        station = c3.selectbox("Station", station_ids, format_func=lambda s: names.get(s, s))
+        with st.container(key="rank_filters"):
+            c1, c2, c3 = st.columns([2, 1, 2])
+            cohort = c1.selectbox("Capture window", cohorts, format_func=window_name,
+                                  help="When the forecast was captured relative to the schedule or the market opening.")
+            metric = temperature_control(c2, key="rank_metric")
+            names = station_names()
+            station_ids = [s for s in names if s in set(scores["station_id"])]
+            station = c3.selectbox("Station", station_ids, format_func=lambda s: names.get(s, s))
 
-        view = scores[(scores["cohort"] == cohort) & (scores["metric"] == metric) &
-                      (scores["station_id"] == station)]
-        view = select_source(view, "rank_source")
+            view = scores[(scores["cohort"] == cohort) & (scores["metric"] == metric) &
+                          (scores["station_id"] == station)]
+            view = select_source(view, "rank_source")
         source = view["source"].iloc[0] if not view.empty else None
         group = next((g for g in accuracy["groups"]
                       if (g["cohort"], g["metric"], g["station_id"], g["outcome_source"]) ==
@@ -251,8 +255,9 @@ with tab_rank:
                     if row.get("captured_at_utc") and row.get("quality") != "capture_time_unverified"
                     and row.get("cohort") == cohort and (station == "all" or row["station_id"] == station))
         latest_capture = max(captures, key=datetime.fromisoformat, default=None)
-        st.caption(f"Latest forecast capture for this station selection and window: {utc_label(latest_capture)}. "
-                   f"Report generated {utc_label(accuracy['generated_at_utc'])}.")
+        # Keep freshness attached to the selected comparison, including pending groups.
+        freshness = (f"Latest capture {utc_label(latest_capture)} · "
+                     f"Report generated {utc_label(accuracy['generated_at_utc'])}")
 
         if group is None:
             st.info("No forecasts in this combination yet.")
@@ -264,23 +269,26 @@ with tab_rank:
                     f"{group['capture_time_mismatch_cases']} captured too far apart.")
         else:
             best = view.sort_values("MAE (°F)").iloc[0]
-            k1, k2, k3, k4 = st.columns(4)
-            k1.metric("Most accurate", best["Provider"])
-            k2.metric("Its mean absolute error", f"{best['MAE (°F)']:.2f} °F",
-                      help="Average size of the miss, ignoring direction.")
-            k3.metric("Shared station-days", group["common_cases"],
-                      help="Cases where every provider in the roster had a forecast captured within 10 minutes of the others.")
-            k4.metric("Distinct target dates", group["distinct_dates"])
+            with st.container(key="rank_metrics"):
+                k1, k2, k3, k4 = st.columns(4)
+                k1.metric("Most accurate", best["Provider"])
+                k2.metric("Lowest MAE", f"{best['MAE (°F)']:.2f} °F",
+                          help="Average size of the miss, ignoring direction.")
+                k3.metric("Shared station-days", group["common_cases"],
+                          help="Cases where every provider in the roster had a forecast captured within 10 minutes of the others.")
+                k4.metric("Distinct target dates", group["distinct_dates"])
 
             left, right = st.columns(2)
-            with left:
+            with left, st.container(key="error_panel"):
                 st.subheader("Mean absolute error")
-                st.altair_chart(mae_chart(view, colors), width="stretch")
-            with right:
+                st.caption("Lower values indicate a closer forecast.")
+                show_chart(mae_chart(view, colors))
+            with right, st.container(key="bias_panel"):
                 st.subheader("Signed bias")
-                st.altair_chart(bias_chart(view, colors), width="stretch")
+                st.caption("Negative is too cool. Positive is too warm.")
+                show_chart(bias_chart(view, colors))
 
-            st.subheader("Scores")
+            st.subheader("Provider scorecard")
             table = view.sort_values("MAE (°F)")[
                 ["Provider", "MAE (°F)", "Bias (°F)", "Within 1°F", "Within 2°F", "Cases"]]
             st.dataframe(
@@ -298,33 +306,35 @@ with tab_rank:
                        f"and {group['capture_time_mismatch_cases']} had captures more than "
                        f"{accuracy['comparison_tolerance_seconds'] // 60} minutes apart.")
 
+        st.caption(freshness)
+
 # --- By station -------------------------------------------------------------
 with tab_station:
     scored = scores if scores.empty else scores[(scores["status"] == "scored") & (scores["station_id"] != "all")]
     if scored.empty:
         st.info("No station has enough shared target dates to score yet.")
     else:
-        s1, s2 = st.columns([2, 1])
-        s_cohort = s1.selectbox("Capture window", sorted(scored["cohort"].unique()), format_func=window_name,
-                                key="station_cohort")
-        s_metric = s2.segmented_control("Temperature", list(METRICS), format_func=METRICS.get,
-                                        default="high", key="station_metric") or "high"
-        grid = scored[(scored["cohort"] == s_cohort) & (scored["metric"] == s_metric)]
-        grid = select_source(grid, "station_source")
+        with st.container(key="station_filters"):
+            s1, s2 = st.columns([2, 1])
+            s_cohort = s1.selectbox("Capture window", sorted(scored["cohort"].unique()), format_func=window_name,
+                                    key="station_cohort")
+            s_metric = temperature_control(s2, key="station_metric")
+            grid = scored[(scored["cohort"] == s_cohort) & (scored["metric"] == s_metric)]
+            grid = select_source(grid, "station_source")
         if grid.empty:
             st.info("No scored stations in this combination yet.")
         else:
             left, right = st.columns(2)
-            with left:
+            with left, st.container(key="station_error"):
                 st.subheader("Mean absolute error (°F)")
-                st.altair_chart(heatmap(grid, "MAE (°F)", colors, diverging=False), width="stretch")
-            with right:
+                show_chart(heatmap(grid, "MAE (°F)", colors, diverging=False))
+            with right, st.container(key="station_bias"):
                 st.subheader("Signed bias (°F)")
-                st.altair_chart(heatmap(grid, "Bias (°F)", colors, diverging=True), width="stretch")
+                show_chart(heatmap(grid, "Bias (°F)", colors, diverging=True))
             st.caption("Each station is scored on its own shared station-days, so sample sizes differ "
                        "by station. Hover a cell for its case count. Stations without enough shared "
                        "target dates are left out.")
-            with st.expander("Table"):
+            with st.expander("Station scorecard"):
                 st.dataframe(
                     grid[["station", "Provider", "MAE (°F)", "Bias (°F)", "Within 2°F", "Cases"]]
                     .sort_values(["station", "MAE (°F)"]),
@@ -345,30 +355,32 @@ with tab_health:
         saved = int((snaps["collection_status"] == "saved").sum())
         outcomes = pd.Series([s for o in snaps.get("outcomes", pd.Series(dtype=object)).dropna()
                               for s in o.values()])
-        h1, h2, h3, h4 = st.columns(4)
-        h1.metric("Expected captures", len(snaps))
-        h2.metric("Saved", f"{saved / len(snaps):.1%}", help=f"{saved} of {len(snaps)}")
-        h3.metric("Outcomes ready", int((outcomes == "ready").sum()))
-        h4.metric("Awaiting measurement", int(outcomes.isin(["measurement_pending", "awaiting_outcome"]).sum()))
+        with st.container(key="health_metrics"):
+            h1, h2, h3, h4 = st.columns(4)
+            h1.metric("Expected captures", f"{len(snaps):,}")
+            h2.metric("Saved", f"{saved / len(snaps):.1%}", help=f"{saved} of {len(snaps)}")
+            h3.metric("Outcomes ready", f"{int((outcomes == 'ready').sum()):,}")
+            h4.metric("Awaiting measurement", int(outcomes.isin(["measurement_pending", "awaiting_outcome"]).sum()))
 
-        st.subheader("Capture status by provider")
-        status_colors = {"Saved": colors["good"], "Missed before measurement start": colors["warning"],
-                         "Missing": colors["serious"], "Request failed": colors["critical"]}
-        counts = snaps.groupby(["Provider", "Status"]).size().reset_index(name="Captures")
-        domain = [s for s in status_colors if s in set(counts["Status"])] + sorted(
-            set(counts["Status"]) - set(status_colors))
-        rng = [status_colors.get(s, "#9c9c9c") for s in domain]
-        stacked = alt.Chart(counts).mark_bar(stroke=None, height={"band": 0.6}).encode(
-            y=alt.Y("Provider:N", title=None),
-            x=alt.X("Captures:Q", stack="normalize", title="Share of expected captures",
-                    axis=alt.Axis(format="%")),
-            color=alt.Color("Status:N", scale=alt.Scale(domain=domain, range=rng),
-                            legend=alt.Legend(orient="top", title=None, labelLimit=320)),
-            order=alt.Order("status_rank:Q"),
-            tooltip=["Provider", "Status", "Captures"],
-        ).transform_calculate(status_rank=f"indexof({json.dumps(domain)}, datum.Status)")
-        st.altair_chart(stacked.properties(height=46 * counts["Provider"].nunique() + 40),
-                        width="stretch")
+        with st.container(key="health_chart"):
+            st.subheader("Capture status by provider")
+            status_colors = {"Saved": colors["good"], "Missed before measurement start": colors["warning"],
+                             "Missing": colors["serious"], "Request failed": colors["critical"]}
+            counts = snaps.groupby(["Provider", "Status"]).size().reset_index(name="Captures")
+            domain = [s for s in status_colors if s in set(counts["Status"])] + sorted(
+                set(counts["Status"]) - set(status_colors))
+            rng = [status_colors.get(s, "#9c9c9c") for s in domain]
+            stacked = alt.Chart(counts).mark_bar(stroke=None, height={"band": 0.6}).encode(
+                y=alt.Y("Provider:N", title=None),
+                x=alt.X("Captures:Q", stack="normalize", title="Share of expected captures",
+                        axis=alt.Axis(format="%", tickCount=5)),
+                color=alt.Color("Status:N", scale=alt.Scale(domain=domain, range=rng),
+                                legend=alt.Legend(orient="bottom", title=None, columns=1, direction="vertical",
+                                                  labelLimit=260)),
+                order=alt.Order("status_rank:Q"),
+                tooltip=["Provider", "Status", "Captures"],
+            ).transform_calculate(status_rank=f"indexof({json.dumps(domain)}, datum.Status)")
+            show_chart(stacked.properties(height=46 * counts["Provider"].nunique() + 40))
 
         kinds = st.columns(2)
         for col, (label, field) in zip(kinds, (("Collection kind", "kind"), ("Capture window", "cohort"))):
@@ -397,7 +409,7 @@ with tab_health:
                 tooltip=["Workflow", alt.Tooltip("Started:T", format="%b %d %H:%M UTC"), "status",
                          alt.Tooltip("Collector (s):Q", format=".1f"), "trigger", "workflow_url"],
             )
-            st.altair_chart(dots.properties(height=280), width="stretch")
+            show_chart(dots.properties(height=280))
             if not failed.empty:
                 st.dataframe(
                     failed[["Workflow", "Started", "failure_count", "workflow_url"]],

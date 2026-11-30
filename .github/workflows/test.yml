@@ -2,9 +2,9 @@ name: Test pipeline
 
 on:
   pull_request:
-    paths: ["streamlit_app.py", "app_pages/**", ".streamlit/**", "src/**", "tests/**", "config/**", "data/verification/**", "requirements*.txt", ".github/workflows/**"]
+    paths: ["streamlit_app.py", "app_pages/**", "static/**", ".streamlit/**", "src/**", "tests/**", "config/**", "data/verification/**", "requirements*.txt", ".github/workflows/**"]
   push:
-    paths: ["streamlit_app.py", "app_pages/**", ".streamlit/**", "src/**", "tests/**", "config/**", "requirements*.txt", ".github/workflows/**"]
+    paths: ["streamlit_app.py", "app_pages/**", "static/**", ".streamlit/**", "src/**", "tests/**", "config/**", "requirements*.txt", ".github/workflows/**"]
   workflow_dispatch:
 
 permissions:

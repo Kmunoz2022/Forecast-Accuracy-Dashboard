@@ -32,18 +32,18 @@ streamlit run streamlit_app.py
 
 The **Provider accuracy** page reads the published reports in `data/verification/`. It
 ranks providers by capture window, temperature and station, shows per-station error and
-bias heatmaps, and tracks collection health and workflow runs. Pull the latest commits
-and click **Reload files** to pick up new reports. Like the reports, this page shows
-aggregate scores only.
+bias heatmaps, and tracks collection health and workflow runs. Open **Reports** to
+switch publication or, after pulling the latest commits locally, choose **Reload files**.
+The scorecards show aggregate results.
 
 The **Forecast model** page presents the models in `src/forecast_model/`. Pick a model
-(Ridge regression or gradient boosting), an uncertainty (Model 3 or a fixed σ per city),
-a prediction cutoff and a temperature in the sidebar. Then pick a station and a test-period
-date. The page shows that day's source forecasts and feature pipeline, then the
-prediction, its 80% range and bracket probabilities. It uses the settled Kalshi brackets
-when that event is on file and marks the bracket that settled. Below that are the test
-period scores against single sources and baselines, error by city, uncertainty
-calibration and the candidates compared on validation. The page trains from
+(ridge regression or gradient boosting), uncertainty method, prediction cutoff and
+temperature at the top of the page. In **Station forecast**, pick a station and a
+test date to compare the prediction, its 80% interval and the observed temperature.
+The same view shows source forecasts, the feature pipeline and bracket probabilities.
+It uses the settled Kalshi brackets when that event is on file and marks the bracket
+that settled. Open **Model evaluation** for test scores against individual sources and
+baselines, error by city, interval coverage and validation candidates. The page trains from
 `data/history/dataset.csv` the same way `src/evaluate_models.py` does. The first load of
 each model takes a few seconds, and the result is cached after that.
 
