@@ -17,7 +17,7 @@
     ]
   },
   "excluded_providers": [],
-  "generated_at_utc": "2026-11-30T01:54:36Z",
+  "generated_at_utc": "2026-11-30T11:29:24Z",
   "lookback_days": 30,
   "runs": [
     {
@@ -15843,6 +15843,30 @@
       "workflow_created_at_utc": "2026-11-30T01:54:15Z",
       "workflow_started_at_utc": "2026-11-30T01:54:15Z",
       "workflow_url": "https://github.com/ZerroCode/Forecast-Accuracy-Dashboard/actions/runs/46337603582"
+    },
+    {
+      "collector_finished_at_utc": "2026-11-30T11:29:22.941425Z",
+      "collector_seconds": 15.751,
+      "collector_started_at_utc": "2026-11-30T11:29:07.190438Z",
+      "creation_to_job_seconds": 9.0,
+      "discovery_seconds": 15.665,
+      "failure_count": 0,
+      "github_run_attempt": "1",
+      "github_run_id": "46409703883",
+      "job_started_at_utc": "2026-11-30T11:28:57Z",
+      "job_to_collector_seconds": 10.19,
+      "kind": "market",
+      "opening_pilot_wait_seconds": 0,
+      "requests": [],
+      "runner_ready_at_utc": "2026-11-30T11:28:59Z",
+      "setup_seconds": 8.19,
+      "status": "completed",
+      "timing_status": "available",
+      "trigger": "schedule",
+      "trigger_schedule": "7 * * * *",
+      "workflow_created_at_utc": "2026-11-30T11:28:48Z",
+      "workflow_started_at_utc": "2026-11-30T11:28:48Z",
+      "workflow_url": "https://github.com/ZerroCode/forecast-accuracy-dashboard/actions/runs/46409703883"
     }
   ],
   "schema_version": 1,
@@ -16226,8 +16250,8 @@
       "delay_seconds": 28709.634046,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -16630,8 +16654,8 @@
       "delay_seconds": 28709.282006,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -17034,8 +17058,8 @@
       "delay_seconds": 28709.412259,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -17438,8 +17462,8 @@
       "delay_seconds": 28709.215243,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -17842,8 +17866,8 @@
       "delay_seconds": 28709.343342,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -18246,8 +18270,8 @@
       "delay_seconds": 28709.142256,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -18650,8 +18674,8 @@
       "delay_seconds": 28709.760312,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -19054,8 +19078,8 @@
       "delay_seconds": 28709.495077,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -19458,8 +19482,8 @@
       "delay_seconds": 28708.560858,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -19862,8 +19886,8 @@
       "delay_seconds": 28708.07341,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -20266,8 +20290,8 @@
       "delay_seconds": 28708.269807,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -20663,8 +20687,8 @@
       "delay_seconds": 28707.926103,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -21063,8 +21087,8 @@
       "delay_seconds": 28708.171553,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -21460,8 +21484,8 @@
       "delay_seconds": 28707.827333,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -21864,8 +21888,8 @@
       "delay_seconds": 28708.672398,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -22268,8 +22292,8 @@
       "delay_seconds": 28708.447716,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -22672,8 +22696,8 @@
       "delay_seconds": 28710.735776,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -23076,8 +23100,8 @@
       "delay_seconds": 28710.198379,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -23480,8 +23504,8 @@
       "delay_seconds": 28710.467049,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -23884,8 +23908,8 @@
       "delay_seconds": 28710.065548,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -24288,8 +24312,8 @@
       "delay_seconds": 28710.331872,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -24692,8 +24716,8 @@
       "delay_seconds": 28709.929825,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -25096,8 +25120,8 @@
       "delay_seconds": 28710.870181,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -25500,8 +25524,8 @@
       "delay_seconds": 28710.601231,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -25784,8 +25808,8 @@
       "delay_seconds": 28712.648615,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -26068,8 +26092,8 @@
       "delay_seconds": 28711.757539,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -26352,8 +26376,8 @@
       "delay_seconds": 28712.149236,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -26636,8 +26660,8 @@
       "delay_seconds": 28711.438362,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -26920,8 +26944,8 @@
       "delay_seconds": 28711.935623,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -27204,8 +27228,8 @@
       "delay_seconds": 28711.206328,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -27488,8 +27512,8 @@
       "delay_seconds": 28712.773796,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -27772,8 +27796,8 @@
       "delay_seconds": 28712.477387,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -29752,8 +29776,8 @@
       "delay_seconds": 28714.37278,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -30036,8 +30060,8 @@
       "delay_seconds": 28713.560743,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -30320,8 +30344,8 @@
       "delay_seconds": 28713.962459,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -30604,8 +30628,8 @@
       "delay_seconds": 28713.304299,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -30888,8 +30912,8 @@
       "delay_seconds": 28713.782756,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -31172,8 +31196,8 @@
       "delay_seconds": 28713.071637,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -31456,8 +31480,8 @@
       "delay_seconds": 28714.582021,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -31740,8 +31764,8 @@
       "delay_seconds": 28714.162852,
       "kind": "daily",
       "outcomes": {
-        "high": "measurement_pending",
-        "low": "measurement_pending"
+        "high": "awaiting_outcome",
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -34320,7 +34344,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -34336,7 +34360,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -35234,7 +35258,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -35250,7 +35274,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -36148,7 +36172,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -36164,7 +36188,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -37062,7 +37086,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -37078,7 +37102,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -37976,7 +38000,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -37992,7 +38016,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -38890,7 +38914,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -38906,7 +38930,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -39804,7 +39828,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -39820,7 +39844,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -40718,7 +40742,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -40734,7 +40758,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "nws",
       "quality": "complete",
@@ -41632,7 +41656,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -41648,7 +41672,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -42546,7 +42570,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -42562,7 +42586,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -43460,7 +43484,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -43476,7 +43500,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -44374,7 +44398,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -44390,7 +44414,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -45288,7 +45312,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -45304,7 +45328,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -46202,7 +46226,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -46218,7 +46242,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -47116,7 +47140,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -47132,7 +47156,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -48030,7 +48054,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -48046,7 +48070,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "open_meteo",
       "quality": "complete",
@@ -48944,7 +48968,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -48960,7 +48984,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -49858,7 +49882,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -49874,7 +49898,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -50772,7 +50796,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -50788,7 +50812,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -51686,7 +51710,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -51702,7 +51726,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -52600,7 +52624,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -52616,7 +52640,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -53514,7 +53538,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -53530,7 +53554,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -54428,7 +54452,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -54444,7 +54468,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -55342,7 +55366,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -55358,7 +55382,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "openweathermap",
       "quality": "complete",
@@ -56022,7 +56046,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -56038,7 +56062,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -56702,7 +56726,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -56718,7 +56742,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -57382,7 +57406,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -57398,7 +57422,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -58076,7 +58100,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -58092,7 +58116,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -58756,7 +58780,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -58772,7 +58796,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -59436,7 +59460,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -59452,7 +59476,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -60130,7 +60154,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -60146,7 +60170,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -60824,7 +60848,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -60840,7 +60864,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "pirate_weather",
       "quality": "complete",
@@ -65744,7 +65768,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -65760,7 +65784,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -66424,7 +66448,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -66440,7 +66464,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -67104,7 +67128,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -67120,7 +67144,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -67798,7 +67822,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -67814,7 +67838,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -68478,7 +68502,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -68494,7 +68518,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -69158,7 +69182,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -69174,7 +69198,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -69852,7 +69876,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -69868,7 +69892,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -70546,7 +70570,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "high": "measurement_pending"
+        "high": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -70562,7 +70586,7 @@
       "kind": "market",
       "market_open_time_utc": "2026-11-28T15:00:00Z",
       "outcomes": {
-        "low": "measurement_pending"
+        "low": "awaiting_outcome"
       },
       "provider": "visual_crossing",
       "quality": "complete",
@@ -70616,7 +70640,8 @@
       "latest_capture_utc": "2026-11-29T20:39:24.636385Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "nws",
@@ -70638,7 +70663,8 @@
       "latest_capture_utc": "2026-11-29T20:39:23.555999Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "nws",
@@ -70660,7 +70686,8 @@
       "latest_capture_utc": "2026-11-29T20:39:24.042432Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "nws",
@@ -70682,7 +70709,8 @@
       "latest_capture_utc": "2026-11-29T20:39:23.261792Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "nws",
@@ -70704,7 +70732,8 @@
       "latest_capture_utc": "2026-11-29T20:39:23.770879Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "nws",
@@ -70726,7 +70755,8 @@
       "latest_capture_utc": "2026-11-29T20:39:23.082238Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "nws",
@@ -70748,8 +70778,8 @@
       "latest_capture_utc": "2026-11-29T20:39:24.941134Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 23
       },
       "provider": "nws",
@@ -70771,7 +70801,8 @@
       "latest_capture_utc": "2026-11-29T20:39:24.291661Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "nws",
@@ -70793,7 +70824,8 @@
       "latest_capture_utc": "2026-11-29T20:39:22.687026Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "open_meteo",
@@ -70815,7 +70847,8 @@
       "latest_capture_utc": "2026-11-29T20:39:22.128752Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "open_meteo",
@@ -70837,7 +70870,8 @@
       "latest_capture_utc": "2026-11-29T20:39:22.449925Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "open_meteo",
@@ -70860,7 +70894,8 @@
       "latest_capture_utc": "2026-11-29T20:39:21.954417Z",
       "median_delay_seconds": 27949.5,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 22
       },
       "provider": "open_meteo",
@@ -70883,7 +70918,8 @@
       "latest_capture_utc": "2026-11-29T20:39:22.274955Z",
       "median_delay_seconds": 28328.0857765,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "open_meteo",
@@ -70906,7 +70942,8 @@
       "latest_capture_utc": "2026-11-29T20:39:21.796910Z",
       "median_delay_seconds": 27949.5,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 22
       },
       "provider": "open_meteo",
@@ -70928,8 +70965,8 @@
       "latest_capture_utc": "2026-11-29T20:39:22.796836Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 23
       },
       "provider": "open_meteo",
@@ -70951,7 +70988,8 @@
       "latest_capture_utc": "2026-11-29T20:39:22.557907Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "open_meteo",
@@ -70973,7 +71011,8 @@
       "latest_capture_utc": "2026-11-29T20:39:25.929412Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "openweathermap",
@@ -70995,7 +71034,8 @@
       "latest_capture_utc": "2026-11-29T20:39:25.341522Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "openweathermap",
@@ -71017,7 +71057,8 @@
       "latest_capture_utc": "2026-11-29T20:39:25.633435Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "openweathermap",
@@ -71039,7 +71080,8 @@
       "latest_capture_utc": "2026-11-29T20:39:25.188710Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "openweathermap",
@@ -71061,7 +71103,8 @@
       "latest_capture_utc": "2026-11-29T20:39:25.504982Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "openweathermap",
@@ -71083,7 +71126,8 @@
       "latest_capture_utc": "2026-11-29T20:39:25.068083Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "openweathermap",
@@ -71105,8 +71149,8 @@
       "latest_capture_utc": "2026-11-29T20:39:26.053232Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 23
       },
       "provider": "openweathermap",
@@ -71128,7 +71172,8 @@
       "latest_capture_utc": "2026-11-29T20:39:25.766004Z",
       "median_delay_seconds": 27951.0,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "openweathermap",
@@ -71150,7 +71195,8 @@
       "latest_capture_utc": "2026-11-29T20:39:27.736674Z",
       "median_delay_seconds": 30127.601237,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "pirate_weather",
@@ -71172,7 +71218,8 @@
       "latest_capture_utc": "2026-11-29T20:39:26.844692Z",
       "median_delay_seconds": 30126.855805,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "pirate_weather",
@@ -71194,7 +71241,8 @@
       "latest_capture_utc": "2026-11-29T20:39:27.244965Z",
       "median_delay_seconds": 30127.241821,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "pirate_weather",
@@ -71216,7 +71264,8 @@
       "latest_capture_utc": "2026-11-29T20:39:26.632868Z",
       "median_delay_seconds": 30126.487161,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "pirate_weather",
@@ -71238,7 +71287,8 @@
       "latest_capture_utc": "2026-11-29T20:39:27.035382Z",
       "median_delay_seconds": 30127.100625,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "pirate_weather",
@@ -71260,7 +71310,8 @@
       "latest_capture_utc": "2026-11-29T20:39:26.402905Z",
       "median_delay_seconds": 30126.336609,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "pirate_weather",
@@ -71282,8 +71333,8 @@
       "latest_capture_utc": "2026-11-29T20:39:27.954600Z",
       "median_delay_seconds": 30127.768098,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 23
       },
       "provider": "pirate_weather",
@@ -71305,7 +71356,8 @@
       "latest_capture_utc": "2026-11-29T20:39:27.431570Z",
       "median_delay_seconds": 30127.342472,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "pirate_weather",
@@ -71495,7 +71547,8 @@
       "latest_capture_utc": "2026-11-29T20:39:29.032013Z",
       "median_delay_seconds": 30128.533571,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "visual_crossing",
@@ -71517,7 +71570,8 @@
       "latest_capture_utc": "2026-11-29T20:39:28.482720Z",
       "median_delay_seconds": 30128.243798,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "visual_crossing",
@@ -71539,7 +71593,8 @@
       "latest_capture_utc": "2026-11-29T20:39:28.774584Z",
       "median_delay_seconds": 30128.412362,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "visual_crossing",
@@ -71561,7 +71616,8 @@
       "latest_capture_utc": "2026-11-29T20:39:28.344344Z",
       "median_delay_seconds": 30128.174023,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "visual_crossing",
@@ -71583,7 +71639,8 @@
       "latest_capture_utc": "2026-11-29T20:39:28.639232Z",
       "median_delay_seconds": 30128.3582,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "visual_crossing",
@@ -71605,7 +71662,8 @@
       "latest_capture_utc": "2026-11-29T20:39:28.166634Z",
       "median_delay_seconds": 30127.964937,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "visual_crossing",
@@ -71627,8 +71685,8 @@
       "latest_capture_utc": "2026-11-29T20:39:29.153466Z",
       "median_delay_seconds": 30131.893207,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 23
       },
       "provider": "visual_crossing",
@@ -71650,7 +71708,8 @@
       "latest_capture_utc": "2026-11-29T20:39:28.878080Z",
       "median_delay_seconds": 30128.474341,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 24
       },
       "provider": "visual_crossing",
@@ -71842,7 +71901,8 @@
       "latest_capture_utc": "2026-11-29T19:11:37.076460Z",
       "median_delay_seconds": 14527.0087385,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "nws",
@@ -71865,7 +71925,8 @@
       "latest_capture_utc": "2026-11-29T19:11:37.954828Z",
       "median_delay_seconds": 14528.393316,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "nws",
@@ -71888,7 +71949,8 @@
       "latest_capture_utc": "2026-11-29T19:11:38.745118Z",
       "median_delay_seconds": 14529.713217,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "nws",
@@ -71911,7 +71973,8 @@
       "latest_capture_utc": "2026-11-29T19:11:39.995806Z",
       "median_delay_seconds": 14531.2124825,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "nws",
@@ -71934,7 +71997,8 @@
       "latest_capture_utc": "2026-11-29T19:11:40.778152Z",
       "median_delay_seconds": 14548.0276695,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "nws",
@@ -71957,7 +72021,8 @@
       "latest_capture_utc": "2026-11-29T19:11:41.554029Z",
       "median_delay_seconds": 14549.336767,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "nws",
@@ -71980,8 +72045,8 @@
       "latest_capture_utc": "2026-11-29T19:11:42.329116Z",
       "median_delay_seconds": 14550.574239000001,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 51
       },
       "provider": "nws",
@@ -72004,7 +72069,8 @@
       "latest_capture_utc": "2026-11-29T19:11:43.116737Z",
       "median_delay_seconds": 14551.9291495,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "nws",
@@ -72027,7 +72093,8 @@
       "latest_capture_utc": "2026-11-29T19:11:36.984454Z",
       "median_delay_seconds": 18155.5487305,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "open_meteo",
@@ -72050,7 +72117,8 @@
       "latest_capture_utc": "2026-11-29T19:11:37.909569Z",
       "median_delay_seconds": 18156.444774,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "open_meteo",
@@ -72073,7 +72141,8 @@
       "latest_capture_utc": "2026-11-29T19:11:38.697892Z",
       "median_delay_seconds": 14529.4470405,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "open_meteo",
@@ -72096,7 +72165,8 @@
       "latest_capture_utc": "2026-11-29T19:11:39.942636Z",
       "median_delay_seconds": 14530.990431999999,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "open_meteo",
@@ -72119,7 +72189,8 @@
       "latest_capture_utc": "2026-11-29T19:11:40.737169Z",
       "median_delay_seconds": 14547.7547405,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "open_meteo",
@@ -72142,7 +72213,8 @@
       "latest_capture_utc": "2026-11-29T19:11:41.511531Z",
       "median_delay_seconds": 14549.108092,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "open_meteo",
@@ -72165,8 +72237,8 @@
       "latest_capture_utc": "2026-11-29T19:11:42.283159Z",
       "median_delay_seconds": 14550.3705195,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 51
       },
       "provider": "open_meteo",
@@ -72189,7 +72261,8 @@
       "latest_capture_utc": "2026-11-29T19:11:43.051382Z",
       "median_delay_seconds": 14551.626034500001,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "open_meteo",
@@ -72212,7 +72285,8 @@
       "latest_capture_utc": "2026-11-29T19:11:37.168353Z",
       "median_delay_seconds": 14527.173564,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "openweathermap",
@@ -72235,7 +72309,8 @@
       "latest_capture_utc": "2026-11-29T19:11:38.041111Z",
       "median_delay_seconds": 14528.5581535,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "openweathermap",
@@ -72258,7 +72333,8 @@
       "latest_capture_utc": "2026-11-29T19:11:38.841755Z",
       "median_delay_seconds": 14529.88665,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "openweathermap",
@@ -72281,7 +72357,8 @@
       "latest_capture_utc": "2026-11-29T19:11:40.082751Z",
       "median_delay_seconds": 14531.359209999999,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "openweathermap",
@@ -72304,7 +72381,8 @@
       "latest_capture_utc": "2026-11-29T19:11:40.865417Z",
       "median_delay_seconds": 14548.1563465,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "openweathermap",
@@ -72327,7 +72405,8 @@
       "latest_capture_utc": "2026-11-29T19:11:41.641702Z",
       "median_delay_seconds": 14549.4666065,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "openweathermap",
@@ -72350,8 +72429,8 @@
       "latest_capture_utc": "2026-11-29T19:11:42.422760Z",
       "median_delay_seconds": 14550.712646,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 51
       },
       "provider": "openweathermap",
@@ -72374,7 +72453,8 @@
       "latest_capture_utc": "2026-11-29T19:11:43.204462Z",
       "median_delay_seconds": 14552.0599585,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 52
       },
       "provider": "openweathermap",
@@ -72397,7 +72477,8 @@
       "latest_capture_utc": "2026-11-29T19:11:37.499410Z",
       "median_delay_seconds": 18275.147566,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "pirate_weather",
@@ -72419,7 +72500,8 @@
       "latest_capture_utc": "2026-11-29T19:11:38.377028Z",
       "median_delay_seconds": 21193.055925,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "pirate_weather",
@@ -72441,7 +72523,8 @@
       "latest_capture_utc": "2026-11-29T19:11:39.171933Z",
       "median_delay_seconds": 18275.754636,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "pirate_weather",
@@ -72463,7 +72546,8 @@
       "latest_capture_utc": "2026-11-29T19:11:40.440096Z",
       "median_delay_seconds": 19735.3627375,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 36
       },
       "provider": "pirate_weather",
@@ -72486,7 +72570,8 @@
       "latest_capture_utc": "2026-11-29T19:11:41.188407Z",
       "median_delay_seconds": 18276.321499,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "pirate_weather",
@@ -72509,7 +72594,8 @@
       "latest_capture_utc": "2026-11-29T19:11:41.954937Z",
       "median_delay_seconds": 21196.324555,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "pirate_weather",
@@ -72531,8 +72617,8 @@
       "latest_capture_utc": "2026-11-29T19:11:42.736267Z",
       "median_delay_seconds": 19737.0798145,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 35
       },
       "provider": "pirate_weather",
@@ -72554,7 +72640,8 @@
       "latest_capture_utc": "2026-11-29T19:11:43.519295Z",
       "median_delay_seconds": 19737.656571,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 36
       },
       "provider": "pirate_weather",
@@ -72753,7 +72840,8 @@
       "latest_capture_utc": "2026-11-29T19:11:37.844951Z",
       "median_delay_seconds": 18275.23464,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "visual_crossing",
@@ -72775,7 +72863,8 @@
       "latest_capture_utc": "2026-11-29T19:11:38.631928Z",
       "median_delay_seconds": 18275.515449,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "visual_crossing",
@@ -72797,7 +72886,8 @@
       "latest_capture_utc": "2026-11-29T19:11:39.864739Z",
       "median_delay_seconds": 18275.80117,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "visual_crossing",
@@ -72819,7 +72909,8 @@
       "latest_capture_utc": "2026-11-29T19:11:40.667233Z",
       "median_delay_seconds": 19735.501401,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 36
       },
       "provider": "visual_crossing",
@@ -72842,7 +72933,8 @@
       "latest_capture_utc": "2026-11-29T19:11:41.440985Z",
       "median_delay_seconds": 18276.369646,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "visual_crossing",
@@ -72865,7 +72957,8 @@
       "latest_capture_utc": "2026-11-29T19:11:42.203349Z",
       "median_delay_seconds": 18276.638797,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 34
       },
       "provider": "visual_crossing",
@@ -72887,8 +72980,8 @@
       "latest_capture_utc": "2026-11-29T19:11:42.977413Z",
       "median_delay_seconds": 19737.215309,
       "outcome_statuses": {
-        "awaiting_outcome": 1,
-        "measurement_pending": 4,
+        "awaiting_outcome": 3,
+        "measurement_pending": 2,
         "ready": 35
       },
       "provider": "visual_crossing",
@@ -72910,7 +73003,8 @@
       "latest_capture_utc": "2026-11-29T19:11:43.761541Z",
       "median_delay_seconds": 19737.798052,
       "outcome_statuses": {
-        "measurement_pending": 4,
+        "awaiting_outcome": 2,
+        "measurement_pending": 2,
         "ready": 36
       },
       "provider": "visual_crossing",
