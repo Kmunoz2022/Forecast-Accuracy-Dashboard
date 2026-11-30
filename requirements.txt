@@ -1,9 +1,7 @@
-pandas
+-r requirements-app.txt
 numpy
 requests
-scikit-learn
 matplotlib
 seaborn
 jupyter
 pyarrow
--r requirements-collection.txt

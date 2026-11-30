@@ -43,11 +43,18 @@ COLORS = {"ink": "#191919", "bar": "#257de0", "cold": "#1b64be", "warm": "#ec464
 # ---------------------------------------------------------------------------
 
 @st.cache_data(show_spinner=False)
-def load_report(kind: str, mtime: float) -> tuple[dict, dict]:
-    """Load one workflow's accuracy and health files. ``mtime`` busts the cache on update."""
-    folder = ROOT / "data" / "verification" / kind
+def load_report(folder: Path, file_times: tuple[int, int]) -> tuple[dict, dict]:
+    """Cache a matched pair, invalidating it when either file changes."""
     accuracy = json.loads((folder / "accuracy.json").read_text(encoding="utf-8"))
     health = json.loads((folder / "health.json").read_text(encoding="utf-8"))
+    for report in (accuracy, health):
+        if report["schema_version"] != 1:
+            raise ValueError("Unsupported report format")
+        utc_label(report["generated_at_utc"])
+    if accuracy["generated_at_utc"] != health["generated_at_utc"]:
+        raise ValueError("Report timestamps differ")
+    if not all(isinstance(rows, list) for rows in (accuracy["groups"], health["snapshots"], health["runs"])):
+        raise ValueError("Invalid report contents")
     return accuracy, health
 
 
@@ -55,11 +62,6 @@ def load_report(kind: str, mtime: float) -> tuple[dict, dict]:
 def station_names() -> dict[str, str]:
     stations = load_stations(ROOT / "config" / "stations.csv")
     return {"all": "All stations", **{s.station_id: f"{s.city} ({s.nws_station_id})" for s in stations}}
-
-
-def report_mtime(kind: str) -> float:
-    path = ROOT / "data" / "verification" / kind / "accuracy.json"
-    return path.stat().st_mtime if path.exists() else 0.0
 
 
 def provider_name(key: str) -> str:
@@ -74,6 +76,14 @@ def source_name(key: str) -> str:
     if key.startswith("kalshi_settlement:"):
         return "Kalshi settlement (" + key.split(":", 1)[1] + ")"
     return SOURCE_NAMES.get(key, key)
+
+
+def select_source(rows: pd.DataFrame, key: str) -> pd.DataFrame:
+    sources = sorted(rows["source"].unique())
+    if len(sources) <= 1:
+        return rows
+    source = st.selectbox("Outcome source", sources, format_func=source_name, key=key)
+    return rows[rows["source"] == source]
 
 
 def utc_label(text: str | None) -> str:
@@ -171,13 +181,18 @@ def heatmap(df: pd.DataFrame, field: str, colors: dict, *, diverging: bool) -> a
 
 colors = COLORS
 
-available = {k: report_mtime(k) for k in REPORTS if report_mtime(k)}
-if not available:
-    st.error("No published reports found under data/verification/. Run `python src/report_collection.py` "
-             "or pull the latest workflow output.")
+loaded = {}
+for workflow, label in REPORTS.items():
+    folder = ROOT / "data" / "verification" / workflow
+    try:
+        times = tuple((folder / name).stat().st_mtime_ns for name in ("accuracy.json", "health.json"))
+        loaded[workflow] = load_report(folder, times)
+    except (OSError, ValueError, KeyError, TypeError):
+        st.sidebar.warning(f"{label} report unavailable.")
+if not loaded:
+    st.error("No readable published report is available.")
     st.stop()
 
-loaded = {k: load_report(k, m) for k, m in available.items()}
 newest = max(loaded, key=lambda k: loaded[k][0]["generated_at_utc"])
 
 with st.sidebar:
@@ -225,10 +240,19 @@ with tab_rank:
         station_ids = [s for s in names if s in set(scores["station_id"])]
         station = c3.selectbox("Station", station_ids, format_func=lambda s: names.get(s, s))
 
-        group = next((g for g in accuracy["groups"] if (g["cohort"], g["metric"], g["station_id"]) ==
-                      (cohort, metric, station)), None)
         view = scores[(scores["cohort"] == cohort) & (scores["metric"] == metric) &
                       (scores["station_id"] == station)]
+        view = select_source(view, "rank_source")
+        source = view["source"].iloc[0] if not view.empty else None
+        group = next((g for g in accuracy["groups"]
+                      if (g["cohort"], g["metric"], g["station_id"], g["outcome_source"]) ==
+                      (cohort, metric, station, source)), None)
+        captures = (row["captured_at_utc"] for row in health["snapshots"]
+                    if row.get("captured_at_utc") and row.get("quality") != "capture_time_unverified"
+                    and row.get("cohort") == cohort and (station == "all" or row["station_id"] == station))
+        latest_capture = max(captures, key=datetime.fromisoformat, default=None)
+        st.caption(f"Latest forecast capture for this station selection and window: {utc_label(latest_capture)}. "
+                   f"Report generated {utc_label(accuracy['generated_at_utc'])}.")
 
         if group is None:
             st.info("No forecasts in this combination yet.")
@@ -276,7 +300,7 @@ with tab_rank:
 
 # --- By station -------------------------------------------------------------
 with tab_station:
-    scored = scores[(scores["status"] == "scored") & (scores["station_id"] != "all")]
+    scored = scores if scores.empty else scores[(scores["status"] == "scored") & (scores["station_id"] != "all")]
     if scored.empty:
         st.info("No station has enough shared target dates to score yet.")
     else:
@@ -286,6 +310,7 @@ with tab_station:
         s_metric = s2.segmented_control("Temperature", list(METRICS), format_func=METRICS.get,
                                         default="high", key="station_metric") or "high"
         grid = scored[(scored["cohort"] == s_cohort) & (scored["metric"] == s_metric)]
+        grid = select_source(grid, "station_source")
         if grid.empty:
             st.info("No scored stations in this combination yet.")
         else:
@@ -348,7 +373,7 @@ with tab_health:
         kinds = st.columns(2)
         for col, (label, field) in zip(kinds, (("Collection kind", "kind"), ("Capture window", "cohort"))):
             with col:
-                tally = snaps[field].dropna().map(window_name if field == "cohort" else REPORTS.get)
+                tally = snaps.get(field, pd.Series(dtype=str)).dropna().map(window_name if field == "cohort" else REPORTS.get)
                 st.dataframe(tally.value_counts().rename_axis(label).reset_index(name="Captures"),
                              hide_index=True, width="stretch")
 
