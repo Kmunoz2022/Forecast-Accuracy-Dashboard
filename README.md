@@ -70,3 +70,7 @@ key in a local `.env`, pass `--key-file .env` to include protected forecasts.
 | [Forecast collection](docs/collection.md) | Configure scheduled workflows, provider credentials and retention settings, or run the collectors locally. |
 | [Historical data and model evaluation](docs/model-evaluation.md) | Build the historical dataset, evaluate forecasts at each prediction cutoff, and compare results with market prices. |
 | [Data and archive maintenance](data/README.md) | Look up file formats and attribution, migrate encrypted archives, or rotate the archive key. |
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
