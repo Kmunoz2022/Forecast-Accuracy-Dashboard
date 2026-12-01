@@ -1,27 +1,27 @@
 # Live forecast collection
 
-As of 2026-12-01T04:24:05Z — complete analysis.
+As of 2026-12-01T19:08:04Z — complete analysis.
 
-Expected captures: 3728. Ranking: available.
+Expected captures: 3848. Ranking: available.
 
 | Measure | Status | Count |
 | --- | --- | ---: |
 | Collection | missed_before_measurement_start | 104 |
-| Collection | missing | 53 |
+| Collection | missing | 93 |
 | Collection | request_failed | 2 |
-| Collection | saved | 3569 |
+| Collection | saved | 3649 |
 | Timing | daily_before_schedule | 40 |
 | Timing | daily_late | 1229 |
-| Timing | market_late | 2236 |
+| Timing | market_late | 2316 |
 | Timing | market_near_open | 64 |
 | Outcome | awaiting_outcome | 10 |
-| Outcome | measurement_pending | 320 |
-| Outcome | ready | 3230 |
+| Outcome | measurement_pending | 240 |
+| Outcome | ready | 3390 |
 
 ## Market openings
 
-- High: 0 of 232 discovered station-days qualified.
-- Low: 0 of 232 discovered station-days qualified.
+- High: 0 of 240 discovered station-days qualified.
+- Low: 0 of 240 discovered station-days qualified.
 
 Dates with a verified high and low at the same station: 0 (milestone: 5).
 
@@ -31,51 +31,51 @@ Lower mean absolute error is better. Positive bias means the forecast was too wa
 
 ### Late daily forecasts · high temperatures
 
-Verified against Kalshi settlement from The Weather Company over 102 shared station-days and 13 distinct target dates.
+Verified against Kalshi settlement from The Weather Company over 110 shared station-days and 14 distinct target dates.
 
 | Provider | Mean absolute error (°F) | Signed bias (°F) |
 | --- | ---: | ---: |
-| NWS | 1.76 | -0.71 |
-| Pirate Weather | 2.13 | -1.47 |
-| Visual Crossing | 2.15 | -1.95 |
-| OpenWeather | 2.41 | -0.49 |
-| Open-Meteo | 2.47 | -1.78 |
+| NWS | 1.76 | -0.73 |
+| Pirate Weather | 2.15 | -1.45 |
+| Visual Crossing | 2.16 | -1.96 |
+| OpenWeather | 2.41 | -0.36 |
+| Open-Meteo | 2.47 | -1.83 |
 
 ### Late daily forecasts · low temperatures
 
-Verified against Kalshi settlement from The Weather Company over 101 shared station-days and 13 distinct target dates.
+Verified against Kalshi settlement from The Weather Company over 109 shared station-days and 14 distinct target dates.
 
 | Provider | Mean absolute error (°F) | Signed bias (°F) |
 | --- | ---: | ---: |
-| NWS | 1.60 | +0.46 |
-| Pirate Weather | 1.64 | +0.40 |
-| Visual Crossing | 1.93 | +0.55 |
-| OpenWeather | 2.37 | -0.10 |
-| Open-Meteo | 3.05 | -2.49 |
+| NWS | 1.61 | +0.49 |
+| Pirate Weather | 1.66 | +0.45 |
+| Visual Crossing | 1.91 | +0.56 |
+| OpenWeather | 2.44 | -0.11 |
+| Open-Meteo | 3.10 | -2.42 |
 
 ### Late market forecasts · high temperatures
 
-Verified against Kalshi settlement from The Weather Company over 129 shared station-days and 17 distinct target dates.
+Verified against Kalshi settlement from The Weather Company over 137 shared station-days and 18 distinct target dates.
 
 | Provider | Mean absolute error (°F) | Signed bias (°F) |
 | --- | ---: | ---: |
-| NWS | 1.79 | -0.83 |
-| Pirate Weather | 2.19 | -1.62 |
-| Visual Crossing | 2.29 | -2.13 |
-| OpenWeather | 2.32 | -0.64 |
-| Open-Meteo | 2.67 | -2.21 |
+| NWS | 1.79 | -0.84 |
+| Pirate Weather | 2.20 | -1.59 |
+| Visual Crossing | 2.29 | -2.12 |
+| OpenWeather | 2.33 | -0.51 |
+| Open-Meteo | 2.67 | -2.25 |
 
 ### Late market forecasts · low temperatures
 
-Verified against Kalshi settlement from The Weather Company over 128 shared station-days and 17 distinct target dates.
+Verified against Kalshi settlement from The Weather Company over 136 shared station-days and 18 distinct target dates.
 
 | Provider | Mean absolute error (°F) | Signed bias (°F) |
 | --- | ---: | ---: |
-| NWS | 1.55 | +0.41 |
-| Pirate Weather | 1.62 | +0.51 |
-| Visual Crossing | 1.92 | +0.63 |
-| OpenWeather | 2.53 | -0.08 |
-| Open-Meteo | 2.75 | -2.24 |
+| NWS | 1.57 | +0.43 |
+| Pirate Weather | 1.64 | +0.54 |
+| Visual Crossing | 1.91 | +0.63 |
+| OpenWeather | 2.63 | -0.09 |
+| Open-Meteo | 2.80 | -2.23 |
 
 ### Near-opening market forecasts · high temperatures
 
