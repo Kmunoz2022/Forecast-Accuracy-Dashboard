@@ -1,33 +1,45 @@
 # Live forecast collection
 
-As of 2026-12-02T12:07:37Z — complete analysis.
+As of 2026-12-02T16:04:59Z — complete analysis.
 
-Expected captures: 3784. Ranking: available.
+Expected captures: 3864. Ranking: available.
 
 | Measure | Status | Count |
 | --- | --- | ---: |
 | Collection | missed_before_measurement_start | 104 |
 | Collection | missing | 93 |
 | Collection | request_failed | 2 |
-| Collection | saved | 3585 |
+| Collection | saved | 3665 |
 | Timing | daily_before_schedule | 80 |
 | Timing | daily_late | 1189 |
-| Timing | market_late | 2252 |
+| Timing | market_late | 2332 |
 | Timing | market_near_open | 64 |
-| Outcome | awaiting_outcome | 170 |
-| Outcome | measurement_pending | 160 |
-| Outcome | ready | 3326 |
+| Outcome | awaiting_outcome | 10 |
+| Outcome | measurement_pending | 240 |
+| Outcome | ready | 3486 |
 
 ## Market openings
 
-- High: 0 of 232 discovered station-days qualified.
-- Low: 0 of 232 discovered station-days qualified.
+- High: 0 of 240 discovered station-days qualified.
+- Low: 0 of 240 discovered station-days qualified.
 
 Dates with a verified high and low at the same station: 0 (milestone: 5).
 
 ## Provider accuracy across stations
 
 Lower mean absolute error is better. Positive bias means the forecast was too warm.
+
+### Early daily forecasts · high temperatures
+
+Verified against Kalshi settlement from The Weather Company over 8 shared station-days and 1 distinct target dates.
+
+Waiting for 5 common target dates.
+
+### Early daily forecasts · low temperatures
+
+Verified against Kalshi settlement from The Weather Company over 8 shared station-days and 1 distinct target dates.
+
+Waiting for 5 common target dates.
 
 ### Late daily forecasts · high temperatures
 
@@ -55,27 +67,27 @@ Verified against Kalshi settlement from The Weather Company over 109 shared stat
 
 ### Late market forecasts · high temperatures
 
-Verified against Kalshi settlement from The Weather Company over 137 shared station-days and 18 distinct target dates.
+Verified against Kalshi settlement from The Weather Company over 145 shared station-days and 19 distinct target dates.
 
 | Provider | Mean absolute error (°F) | Signed bias (°F) |
 | --- | ---: | ---: |
-| NWS | 1.79 | -0.84 |
-| Pirate Weather | 2.20 | -1.59 |
-| Visual Crossing | 2.29 | -2.12 |
-| OpenWeather | 2.33 | -0.51 |
-| Open-Meteo | 2.67 | -2.25 |
+| NWS | 1.77 | -0.84 |
+| Pirate Weather | 2.21 | -1.63 |
+| Visual Crossing | 2.30 | -2.14 |
+| OpenWeather | 2.33 | -0.56 |
+| Open-Meteo | 2.72 | -2.32 |
 
 ### Late market forecasts · low temperatures
 
-Verified against Kalshi settlement from The Weather Company over 136 shared station-days and 18 distinct target dates.
+Verified against Kalshi settlement from The Weather Company over 144 shared station-days and 19 distinct target dates.
 
 | Provider | Mean absolute error (°F) | Signed bias (°F) |
 | --- | ---: | ---: |
-| NWS | 1.57 | +0.43 |
-| Pirate Weather | 1.64 | +0.54 |
-| Visual Crossing | 1.91 | +0.63 |
-| OpenWeather | 2.63 | -0.09 |
-| Open-Meteo | 2.80 | -2.23 |
+| NWS | 1.62 | +0.44 |
+| Pirate Weather | 1.68 | +0.53 |
+| Visual Crossing | 1.91 | +0.62 |
+| OpenWeather | 2.56 | -0.06 |
+| Open-Meteo | 2.83 | -2.22 |
 
 ### Near-opening market forecasts · high temperatures
 
