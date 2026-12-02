@@ -1,27 +1,27 @@
 # Live forecast collection
 
-As of 2026-12-01T19:08:04Z — complete analysis.
+As of 2026-12-02T12:07:37Z — complete analysis.
 
-Expected captures: 3848. Ranking: available.
+Expected captures: 3784. Ranking: available.
 
 | Measure | Status | Count |
 | --- | --- | ---: |
 | Collection | missed_before_measurement_start | 104 |
 | Collection | missing | 93 |
 | Collection | request_failed | 2 |
-| Collection | saved | 3649 |
-| Timing | daily_before_schedule | 40 |
-| Timing | daily_late | 1229 |
-| Timing | market_late | 2316 |
+| Collection | saved | 3585 |
+| Timing | daily_before_schedule | 80 |
+| Timing | daily_late | 1189 |
+| Timing | market_late | 2252 |
 | Timing | market_near_open | 64 |
-| Outcome | awaiting_outcome | 10 |
-| Outcome | measurement_pending | 240 |
-| Outcome | ready | 3390 |
+| Outcome | awaiting_outcome | 170 |
+| Outcome | measurement_pending | 160 |
+| Outcome | ready | 3326 |
 
 ## Market openings
 
-- High: 0 of 240 discovered station-days qualified.
-- Low: 0 of 240 discovered station-days qualified.
+- High: 0 of 232 discovered station-days qualified.
+- Low: 0 of 232 discovered station-days qualified.
 
 Dates with a verified high and low at the same station: 0 (milestone: 5).
 
