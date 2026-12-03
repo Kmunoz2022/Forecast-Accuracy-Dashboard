@@ -1,0 +1,2760 @@
+{
+  "collector_finished_at_utc": "2026-12-03T16:14:08.240037Z",
+  "collector_started_at_utc": "2026-12-03T16:08:59.308910Z",
+  "discovery": [
+    {
+      "events": 64,
+      "failure_count": 0,
+      "finished_at_utc": "2026-12-03T16:09:15.452641Z",
+      "started_at_utc": "2026-12-03T16:08:59.309132Z"
+    },
+    {
+      "events": 64,
+      "failure_count": 0,
+      "finished_at_utc": "2026-12-03T16:10:03.203618Z",
+      "started_at_utc": "2026-12-03T16:09:54.249195Z"
+    },
+    {
+      "events": 64,
+      "failure_count": 0,
+      "finished_at_utc": "2026-12-03T16:10:42.163731Z",
+      "started_at_utc": "2026-12-03T16:10:33.320671Z"
+    },
+    {
+      "events": 64,
+      "failure_count": 0,
+      "finished_at_utc": "2026-12-03T16:11:21.123482Z",
+      "started_at_utc": "2026-12-03T16:11:12.280207Z"
+    },
+    {
+      "events": 64,
+      "failure_count": 0,
+      "finished_at_utc": "2026-12-03T16:12:00.035539Z",
+      "started_at_utc": "2026-12-03T16:11:51.241149Z"
+    },
+    {
+      "events": 64,
+      "failure_count": 0,
+      "finished_at_utc": "2026-12-03T16:12:39.026920Z",
+      "started_at_utc": "2026-12-03T16:12:30.162559Z"
+    },
+    {
+      "events": 64,
+      "failure_count": 0,
+      "finished_at_utc": "2026-12-03T16:13:18.148618Z",
+      "started_at_utc": "2026-12-03T16:13:09.145049Z"
+    },
+    {
+      "events": 64,
+      "failure_count": 0,
+      "finished_at_utc": "2026-12-03T16:13:57.103442Z",
+      "started_at_utc": "2026-12-03T16:13:48.268002Z"
+    },
+    {
+      "events": 64,
+      "failure_count": 0,
+      "finished_at_utc": "2026-12-03T16:14:08.119902Z",
+      "started_at_utc": "2026-12-03T16:13:59.309061Z"
+    }
+  ],
+  "expected": [
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "nws",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC01",
+      "market_open_time_utc": "2026-11-30T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-01"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "nws",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC02",
+      "market_open_time_utc": "2026-12-01T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-02"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "nws",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC03",
+      "market_open_time_utc": "2026-12-02T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-03"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTNYC-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXLOWTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-04"
+    }
+  ],
+  "failure_count": 0,
+  "github_job": "collect",
+  "github_run_attempt": "1",
+  "github_run_id": "47147075970",
+  "job_started_at_utc": "2026-12-03T16:08:47Z",
+  "kind": "market",
+  "opening_pilot_wait_seconds": 300,
+  "requests": [
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-03T16:09:15.785623Z",
+      "request_seconds": 0.124,
+      "request_started_at_utc": "2026-12-03T16:09:15.661675Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-03T16:09:15.916731Z",
+      "request_seconds": 0.129,
+      "request_started_at_utc": "2026-12-03T16:09:15.787607Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-03T16:09:16.016782Z",
+      "request_seconds": 0.098,
+      "request_started_at_utc": "2026-12-03T16:09:15.918905Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-03T16:09:16.464599Z",
+      "request_seconds": 0.445,
+      "request_started_at_utc": "2026-12-03T16:09:16.019125Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTBOS-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-03T16:09:16.827605Z",
+      "request_seconds": 0.361,
+      "request_started_at_utc": "2026-12-03T16:09:16.466929Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-03T16:09:17.887181Z",
+      "request_seconds": 1.051,
+      "request_started_at_utc": "2026-12-03T16:09:16.836260Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-03T16:09:17.998134Z",
+      "request_seconds": 0.108,
+      "request_started_at_utc": "2026-12-03T16:09:17.889829Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-03T16:09:18.026468Z",
+      "request_seconds": 0.026,
+      "request_started_at_utc": "2026-12-03T16:09:18.000727Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-03T16:09:18.419835Z",
+      "request_seconds": 0.391,
+      "request_started_at_utc": "2026-12-03T16:09:18.028994Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHCHI-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-03T16:09:18.769459Z",
+      "request_seconds": 0.243,
+      "request_started_at_utc": "2026-12-03T16:09:18.526033Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-03T16:09:18.902422Z",
+      "request_seconds": 0.12,
+      "request_started_at_utc": "2026-12-03T16:09:18.782203Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-03T16:09:19.037696Z",
+      "request_seconds": 0.133,
+      "request_started_at_utc": "2026-12-03T16:09:18.905193Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-03T16:09:19.083007Z",
+      "request_seconds": 0.043,
+      "request_started_at_utc": "2026-12-03T16:09:19.040487Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-03T16:09:19.577641Z",
+      "request_seconds": 0.492,
+      "request_started_at_utc": "2026-12-03T16:09:19.085716Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTDAL-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-03T16:09:19.824038Z",
+      "request_seconds": 0.244,
+      "request_started_at_utc": "2026-12-03T16:09:19.580508Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-03T16:09:19.935782Z",
+      "request_seconds": 0.066,
+      "request_started_at_utc": "2026-12-03T16:09:19.869814Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-03T16:09:20.045678Z",
+      "request_seconds": 0.106,
+      "request_started_at_utc": "2026-12-03T16:09:19.939458Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-03T16:09:20.071208Z",
+      "request_seconds": 0.022,
+      "request_started_at_utc": "2026-12-03T16:09:20.048708Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-03T16:09:20.453900Z",
+      "request_seconds": 0.38,
+      "request_started_at_utc": "2026-12-03T16:09:20.073970Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-03T16:09:20.702542Z",
+      "request_seconds": 0.246,
+      "request_started_at_utc": "2026-12-03T16:09:20.457012Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-03T16:09:20.748113Z",
+      "request_seconds": 0.033,
+      "request_started_at_utc": "2026-12-03T16:09:20.715267Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-03T16:09:20.836305Z",
+      "request_seconds": 0.085,
+      "request_started_at_utc": "2026-12-03T16:09:20.751513Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-03T16:09:20.879489Z",
+      "request_seconds": 0.04,
+      "request_started_at_utc": "2026-12-03T16:09:20.839652Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-03T16:09:21.303986Z",
+      "request_seconds": 0.421,
+      "request_started_at_utc": "2026-12-03T16:09:20.882839Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHMIA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-03T16:09:21.560102Z",
+      "request_seconds": 0.253,
+      "request_started_at_utc": "2026-12-03T16:09:21.307235Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-03T16:09:21.607212Z",
+      "request_seconds": 0.033,
+      "request_started_at_utc": "2026-12-03T16:09:21.574538Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-03T16:09:21.743529Z",
+      "request_seconds": 0.133,
+      "request_started_at_utc": "2026-12-03T16:09:21.610747Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-03T16:09:21.775495Z",
+      "request_seconds": 0.028,
+      "request_started_at_utc": "2026-12-03T16:09:21.747134Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-03T16:09:22.068369Z",
+      "request_seconds": 0.289,
+      "request_started_at_utc": "2026-12-03T16:09:21.778986Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-03T16:09:22.297729Z",
+      "request_seconds": 0.226,
+      "request_started_at_utc": "2026-12-03T16:09:22.071848Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-03T16:09:22.362572Z",
+      "request_seconds": 0.033,
+      "request_started_at_utc": "2026-12-03T16:09:22.329335Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-03T16:09:22.547914Z",
+      "request_seconds": 0.121,
+      "request_started_at_utc": "2026-12-03T16:09:22.427212Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-03T16:09:22.583444Z",
+      "request_seconds": 0.031,
+      "request_started_at_utc": "2026-12-03T16:09:22.551969Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-03T16:09:23.003263Z",
+      "request_seconds": 0.416,
+      "request_started_at_utc": "2026-12-03T16:09:22.587117Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSFO-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-03T16:09:23.272601Z",
+      "request_seconds": 0.266,
+      "request_started_at_utc": "2026-12-03T16:09:23.006980Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-03T16:09:23.359138Z",
+      "request_seconds": 0.064,
+      "request_started_at_utc": "2026-12-03T16:09:23.295443Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-03T16:09:23.510151Z",
+      "request_seconds": 0.147,
+      "request_started_at_utc": "2026-12-03T16:09:23.363166Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-03T16:09:23.551546Z",
+      "request_seconds": 0.036,
+      "request_started_at_utc": "2026-12-03T16:09:23.515725Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-03T16:09:23.987852Z",
+      "request_seconds": 0.432,
+      "request_started_at_utc": "2026-12-03T16:09:23.555475Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    },
+    {
+      "event_ticker": "KXHIGHTSEA-26DEC04",
+      "market_open_time_utc": "2026-12-03T15:00:00Z",
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-03T16:09:24.233326Z",
+      "request_seconds": 0.241,
+      "request_started_at_utc": "2026-12-03T16:09:23.991826Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-04"
+    }
+  ],
+  "runner_ready_at_utc": "2026-12-03T16:08:49Z",
+  "schema_version": 1,
+  "status": "completed",
+  "timing_status": "available",
+  "trigger": "schedule",
+  "trigger_schedule": "57 13,14 * * *",
+  "workflow_created_at_utc": "2026-12-03T16:08:44Z",
+  "workflow_started_at_utc": "2026-12-03T16:08:44Z",
+  "workflow_url": "https://github.com/ZerroCode/forecast-accuracy-dashboard/actions/runs/47147075970"
+}
