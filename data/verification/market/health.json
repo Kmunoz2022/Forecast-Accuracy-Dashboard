@@ -17,7 +17,7 @@
     ]
   },
   "excluded_providers": [],
-  "generated_at_utc": "2026-12-03T16:14:09Z",
+  "generated_at_utc": "2026-12-03T18:07:27Z",
   "lookback_days": 30,
   "runs": [
     {
@@ -19490,6 +19490,30 @@
       "workflow_created_at_utc": "2026-12-03T16:08:44Z",
       "workflow_started_at_utc": "2026-12-03T16:08:44Z",
       "workflow_url": "https://github.com/ZerroCode/forecast-accuracy-dashboard/actions/runs/47147075970"
+    },
+    {
+      "collector_finished_at_utc": "2026-12-03T18:07:26.912995Z",
+      "collector_seconds": 14.357,
+      "collector_started_at_utc": "2026-12-03T18:07:12.555752Z",
+      "creation_to_job_seconds": 3.0,
+      "discovery_seconds": 14.287,
+      "failure_count": 0,
+      "github_run_attempt": "1",
+      "github_run_id": "47170053587",
+      "job_started_at_utc": "2026-12-03T18:06:46Z",
+      "job_to_collector_seconds": 26.556,
+      "kind": "market",
+      "opening_pilot_wait_seconds": 0,
+      "requests": [],
+      "runner_ready_at_utc": "2026-12-03T18:06:51Z",
+      "setup_seconds": 21.556,
+      "status": "completed",
+      "timing_status": "available",
+      "trigger": "schedule",
+      "trigger_schedule": "7 * * * *",
+      "workflow_created_at_utc": "2026-12-03T18:06:43Z",
+      "workflow_started_at_utc": "2026-12-03T18:06:43Z",
+      "workflow_url": "https://github.com/ZerroCode/forecast-accuracy-dashboard/actions/runs/47170053587"
     }
   ],
   "schema_version": 1,

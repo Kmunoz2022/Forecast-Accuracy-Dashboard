@@ -1,6 +1,6 @@
 # Live forecast collection
 
-As of 2026-12-03T16:14:09Z — complete analysis.
+As of 2026-12-03T18:07:27Z — complete analysis.
 
 Expected captures: 3880. Ranking: available.
 
