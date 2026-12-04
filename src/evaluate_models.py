@@ -16,6 +16,8 @@ For each cutoff:
    bracket (no prices needed).
 5. Turns daily-high predictions into bracket probabilities and compares them with
    Kalshi prices snapshotted at the same cutoff (src/backfill_prices.py --cutoff).
+   Model 4 combines the price with the weather probability and tests whether weather
+   adds information the market lacks.
 
 Writes outputs/<cutoff>/metrics.json, kalshi_test_markets.csv and figures/.
 Needs the analysis packages: pip install pandas numpy scikit-learn matplotlib
@@ -33,6 +35,7 @@ from forecast_model.contribution import ablation, feature_groups, paired_bootstr
 from forecast_model.data import CITY, CUTOFFS, TEST_START, VAL_START, Cutoff, label, load_dataset, split
 from forecast_model.evaluation import baselines, climatology, common_days, score
 from forecast_model.features import build_features, target_column, uncertainty_features
+from forecast_model.market_model import market_model_test
 from forecast_model.models import FittedFamily, candidates, fit_family
 from forecast_model.uncertainty import FittedSigma, fit_sigma, prob_scores
 
@@ -166,6 +169,7 @@ def evaluate_kalshi(high: dict, predictions: pd.DataFrame, cutoff: Cutoff, histo
         results[name] = {**markets.scores(m, f"model_p_{name}"), "paper_trading": trading}
     results["blend"] = markets.blend_test(m, "model_p_ridge", holdout_start="2026-06-01")
     results["blend_m3"] = markets.blend_test(m, "model_p_ridge_m3", holdout_start="2026-06-01")
+    results["market_model"] = market_model_test(m, "model_p_ridge_m3", holdout_start="2026-06-01")
 
     plots.calibration(m, [("market_p", "Kalshi market", plots.MARKET),
                           ("model_p_ridge", "Ridge, fixed σ per city", plots.BASE),
@@ -209,6 +213,7 @@ def print_report(report: dict) -> None:
         for blend in ("blend", "blend_m3"):
             print(f"{blend}: weight on market (chosen before {kalshi[blend]['holdout_start']}): "
                   f"{kalshi[blend]['market_weight']}")
+        print_market_model(kalshi["market_model"])
     else:
         print(f"\n(no Kalshi prices for this cutoff yet; run src/backfill_prices.py --cutoff {report['cutoff']})")
 
@@ -237,6 +242,19 @@ def print_contribution(c: dict) -> None:
     for s in c["significance"]:
         print(f"{s['a']} vs {s['b']}: {s['improvement']:+.3f}°F  95% CI [{s['ci_low']:+.3f}, "
               f"{s['ci_high']:+.3f}]  p = {s['p_value']:.3f}  ({s['weeks']} weeks)")
+
+
+def print_market_model(mm: dict) -> None:
+    print(f"-- Model 4: does weather add to the market? Fit on {mm['tune_events']} days before "
+          f"{mm['holdout_start']}, scored on {mm['holdout_events']} days after --")
+    for name, w in mm["weights"].items():
+        print(f"{name:20} weights {w}")
+    for name, s in mm["scores"].items():
+        print(f"{name:20} picked winner {s['top_bracket_hit_rate']:.1%}  brier {s['brier']:.4f}  "
+              f"log loss {s['log_loss']:.3f}")
+    for s in mm["significance"]:
+        print(f"{s['a']} vs {s['b']}: log loss {s['improvement']:+.4f} lower  95% CI "
+              f"[{s['ci_low']:+.4f}, {s['ci_high']:+.4f}]  p = {s['p_value']:.3f}  ({s['weeks']} weeks)")
 
 
 def main() -> int:

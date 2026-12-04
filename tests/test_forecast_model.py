@@ -20,6 +20,7 @@ if pd is not None:
 
     from forecast_model.contribution import feature_groups, paired_bootstrap
     from forecast_model.data import CUTOFFS, START, TEST_START, VAL_START, split
+    from forecast_model.market_model import fit_pool, market_model_test, pool_probs
     from forecast_model.evaluation import score
     from forecast_model.features import build_features, uncertainty_features
     from forecast_model.uncertainty import (EMBARGO_DAYS, integer_prob, out_of_fold, predict_sigma,
@@ -141,6 +142,45 @@ class ContributionTests(unittest.TestCase):
         self.assertAlmostEqual(s["improvement"], 0.2 * worse.abs().mean())
         self.assertLess(paired_bootstrap(noisy, noisy.sample(frac=1, random_state=0).set_axis(noisy.index),
                                          dates, draws=2000)["ci_low"], 0)
+
+
+def synthetic_events(days: int, informative: bool, seed: int = 0) -> "pd.DataFrame":
+    """Six brackets a day. The market sees half the truth; the weather column sees the other
+    half when `informative`, otherwise pure noise."""
+    rng = np.random.default_rng(seed)
+    rows = []
+    for day, date in enumerate(pd.date_range("2026-01-01", periods=days).strftime("%Y-%m-%d")):
+        market_part, weather_part = rng.normal(0, 1, 6), rng.normal(0, 1, 6)
+        truth = np.exp(market_part + weather_part)
+        winner = rng.choice(6, p=truth / truth.sum())
+        weather = weather_part if informative else rng.normal(0, 1, 6)
+        market, model = np.exp(market_part), np.exp(weather)
+        for i in range(6):
+            rows.append({"event_ticker": f"E{day}", "date": date, "won": int(i == winner),
+                         "market_p": market[i] / market.sum(), "model_p": model[i] / model.sum()})
+    return pd.DataFrame(rows)
+
+
+@unittest.skipIf(pd is None, "analysis packages not installed")
+class MarketModelTests(unittest.TestCase):
+    def test_unit_market_weight_reproduces_the_market(self):
+        m = synthetic_events(20, informative=True)
+        p = pool_probs(m, ["market_p", "model_p"], [1, 0])
+        np.testing.assert_allclose(p, m.market_p, rtol=1e-9)
+        np.testing.assert_allclose(p.groupby(m.event_ticker).sum(), 1.0)
+
+    def test_weather_gets_weight_only_when_it_carries_information(self):
+        informative = fit_pool(synthetic_events(3000, informative=True, seed=1), ["market_p", "model_p"])
+        noise = fit_pool(synthetic_events(3000, informative=False, seed=2), ["market_p", "model_p"])
+        self.assertAlmostEqual(informative[1], 1.0, delta=0.15)
+        self.assertAlmostEqual(noise[1], 0.0, delta=0.1)
+
+    def test_holdout_comparison_detects_useful_weather(self):
+        r = market_model_test(synthetic_events(600, informative=True, seed=3), "model_p", "2026-06-01")
+        self.assertEqual(r["tune_events"] + r["holdout_events"], 600)
+        first = r["significance"][0]
+        self.assertEqual((first["a"], first["b"]), ("market_weather", "market_recalibrated"))
+        self.assertGreater(first["ci_low"], 0)
 
 
 @unittest.skipIf(pd is None, "analysis packages not installed")

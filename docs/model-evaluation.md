@@ -39,6 +39,7 @@ learning and evaluates the result:
 | `uncertainty.py` | Model 3: a per-day forecast uncertainty and tail shape, learned from out-of-fold errors |
 | `evaluation.py` | Baselines (each source, averages, persistence, climatology) and the error table |
 | `contribution.py` | What ML adds: feature-group ablation and paired bootstrap tests between methods |
+| `market_model.py` | Model 4: combines Kalshi prices with weather probabilities to test whether weather adds information |
 | `markets.py` | Bracket probabilities from forecasts; scoring against settled brackets and Kalshi prices, paper trading, market/model blend |
 | `plots.py` | Report figures |
 
@@ -54,6 +55,12 @@ group in turn, and its test error is compared with the full model's. Trailing bi
 bias-corrected forecasts are removed together because either one can recover the other.
 Differences between methods are tested with a paired bootstrap that resamples whole
 weeks of station-days, since errors on nearby days and across cities are correlated.
+
+Model 4 asks whether weather adds information beyond the market at the same moment.
+Each bracket's probability is a softmax over the day's brackets of weighted log market
+and log weather probabilities, fitted on days before June 2026 and scored after. It is
+compared with the market alone and with a recalibrated market (only the market weight
+fitted), so weather gets credit only for information the price lacks.
 
 Every result is computed at two prediction cutoffs, each using only what was
 published by then:
