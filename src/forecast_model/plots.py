@@ -80,6 +80,25 @@ def ablation(rows: pd.DataFrame, title: str, path: Path) -> None:
     _save(fig, path)
 
 
+def monthly_weights(rows: list[dict], title: str, path: Path) -> None:
+    """Model 4 weights fitted month by month. Market weight above 1 means prices were too modest."""
+    months = [r["month"] for r in rows]
+    x = np.arange(len(rows))
+    fig, ax = plt.subplots(figsize=(8, 4))
+    ax.axhline(1, color="#555", lw=1, ls="--", label="Market weight 1 = prices taken as they are")
+    ax.axhline(0, color="#555", lw=0.8)
+    ax.plot(x, [r["market_weight_alone"] for r in rows], "o-", color=MARKET, lw=2, label="Market weight (market alone)")
+    ax.plot(x, [r["weather_weight"] for r in rows], "o-", color=ACCENT, lw=2, label="Weather weight (with market)")
+    ax.set_xticks(x, [m[5:] + "/" + m[2:4] for m in months])
+    ax.set_xlabel("Month (2026)")
+    ax.set_ylabel("Fitted weight")
+    ax.set_title(title)
+    ax.grid(color="#e6e6e6", lw=0.8)
+    ax.set_axisbelow(True)
+    ax.legend(fontsize=8)
+    _save(fig, path)
+
+
 def calibration(m: pd.DataFrame, series: list[tuple[str, str, str]], title: str, path: Path) -> None:
     """Reliability diagram for bracket probabilities; `series` holds (column, label, color)."""
     fig, ax = plt.subplots(figsize=(5.5, 5))

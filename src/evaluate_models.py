@@ -169,7 +169,9 @@ def evaluate_kalshi(high: dict, predictions: pd.DataFrame, cutoff: Cutoff, histo
         results[name] = {**markets.scores(m, f"model_p_{name}"), "paper_trading": trading}
     results["blend"] = markets.blend_test(m, "model_p_ridge", holdout_start="2026-06-01")
     results["blend_m3"] = markets.blend_test(m, "model_p_ridge_m3", holdout_start="2026-06-01")
-    results["market_model"] = market_model_test(m, "model_p_ridge_m3", holdout_start="2026-06-01")
+    results["market_model"] = market_model_test(m, "model_p_ridge_m3", "sigma_ridge", holdout_start="2026-06-01")
+    plots.monthly_weights(results["market_model"]["by_month"], f"Model 4 weights by month, {cutoff.name} cutoff",
+                          out_dir / "figures" / "market_weights_by_month.png")
 
     plots.calibration(m, [("market_p", "Kalshi market", plots.MARKET),
                           ("model_p_ridge", "Ridge, fixed σ per city", plots.BASE),
@@ -255,6 +257,17 @@ def print_market_model(mm: dict) -> None:
     for s in mm["significance"]:
         print(f"{s['a']} vs {s['b']}: log loss {s['improvement']:+.4f} lower  95% CI "
               f"[{s['ci_low']:+.4f}, {s['ci_high']:+.4f}]  p = {s['p_value']:.3f}  ({s['weeks']} weeks)")
+    print("-- Model 4 by month (each month fitted on its own; market weight > 1 = market underconfident) --")
+    for r in mm["by_month"]:
+        print(f"{r['month']}  {r['events']:4} days  market alone {r['market_weight_alone']:.2f}  "
+              f"with weather: market {r['market_weight']:.2f}, weather {r['weather_weight']:+.2f}")
+    for key, title in (("by_city", "city"), ("by_uncertainty", "weather-model uncertainty")):
+        print(f"-- Model 4 holdout by {title}: does weather beat the recalibrated market? --")
+        for r in mm[key]:
+            s = r["weather_vs_recalibrated"]
+            print(f"{r['slice']:15} {s['n']:4} days  log loss market {r['log_loss_market']:.3f}  recalibrated "
+                  f"{r['log_loss_market_recalibrated']:.3f}  + weather {r['log_loss_market_weather']:.3f}  "
+                  f"gain {s['improvement']:+.4f} [{s['ci_low']:+.4f}, {s['ci_high']:+.4f}]  p = {s['p_value']:.3f}")
 
 
 def main() -> int:

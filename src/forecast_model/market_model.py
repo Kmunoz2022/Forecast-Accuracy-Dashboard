@@ -16,6 +16,7 @@ from scipy.optimize import minimize
 from scipy.special import logsumexp
 
 from forecast_model.contribution import paired_bootstrap
+from forecast_model.data import CITY
 from forecast_model.markets import scores
 
 FLOOR = 1e-4  # probabilities are clipped before taking logs
@@ -53,8 +54,10 @@ def event_log_loss(m: pd.DataFrame, column: str) -> pd.Series:
     return pd.Series(-np.log(np.clip(winners[column].to_numpy(), FLOOR, 1)), winners["event_ticker"].to_numpy())
 
 
-def market_model_test(m: pd.DataFrame, weather_column: str, holdout_start: str) -> dict:
-    """Fit on events before `holdout_start`, score after it, on the same events for every variant."""
+def market_model_test(m: pd.DataFrame, weather_column: str, sigma_column: str, holdout_start: str) -> dict:
+    """Fit on events before `holdout_start`, score after it, on the same events for every variant.
+    Robustness: weights refit month by month, and holdout results by city and by how uncertain
+    the weather model was that day (Model 3's sigma, in thirds)."""
     tune, hold = m[m["date"] < holdout_start], m[m["date"] >= holdout_start].copy()
     variants = {"market_recalibrated": ["market_p"], "market_weather": ["market_p", weather_column],
                 "weather_only": [weather_column]}
@@ -75,4 +78,34 @@ def market_model_test(m: pd.DataFrame, weather_column: str, holdout_start: str) 
             "scores": {n: scores(hold, "market_p" if n == "market" else f"{n}_p") for n in names},
             "significance": [compare("market_weather", "market_recalibrated"),
                              compare("market_weather", "market"),
-                             compare("market_recalibrated", "market")]}
+                             compare("market_recalibrated", "market")],
+            "by_month": weights_by_month(m, weather_column),
+            "by_city": holdout_slices(hold, hold["station_id"].map(CITY)),
+            "by_uncertainty": holdout_slices(hold, pd.qcut(hold[sigma_column], 3,
+                                                           labels=["low σ", "middle σ", "high σ"]))}
+
+
+def weights_by_month(m: pd.DataFrame, weather_column: str) -> list[dict]:
+    """Recalibration and market + weather weights fitted separately in each month. A market
+    weight above 1 every month means the underconfidence is not one season's quirk."""
+    rows = []
+    for month, frame in m.groupby(m["date"].str[:7]):
+        recal = fit_pool(frame, ["market_p"])
+        both = fit_pool(frame, ["market_p", weather_column])
+        rows.append({"month": month, "events": int(frame["event_ticker"].nunique()),
+                     "market_weight_alone": float(recal[0]), "market_weight": float(both[0]),
+                     "weather_weight": float(both[1])})
+    return rows
+
+
+def holdout_slices(hold: pd.DataFrame, slice_of: pd.Series) -> list[dict]:
+    """Market + weather against the recalibrated market within each slice of holdout days."""
+    rows = []
+    for name, frame in hold.groupby(slice_of, observed=True):
+        losses = {n: event_log_loss(frame, f"{n}_p") for n in ("market", "market_recalibrated", "market_weather")}
+        dates = frame.drop_duplicates("event_ticker").set_index("event_ticker")["date"]
+        dates = pd.Series(dates.reindex(losses["market"].index).to_numpy(), losses["market"].index)
+        rows.append({"slice": str(name), **{f"log_loss_{n}": float(v.mean()) for n, v in losses.items()},
+                     "weather_vs_recalibrated": paired_bootstrap(losses["market_weather"],
+                                                                 losses["market_recalibrated"], dates)})
+    return rows

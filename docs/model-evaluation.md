@@ -61,6 +61,9 @@ Each bracket's probability is a softmax over the day's brackets of weighted log 
 and log weather probabilities, fitted on days before June 2026 and scored after. It is
 compared with the market alone and with a recalibrated market (only the market weight
 fitted), so weather gets credit only for information the price lacks.
+As robustness checks, the weights are refit month by month (is the market's
+underconfidence seasonal?), and the holdout comparison is repeated by city and by
+thirds of Model 3's uncertainty (does weather help only in some places or on hard days?).
 
 Every result is computed at two prediction cutoffs, each using only what was
 published by then:

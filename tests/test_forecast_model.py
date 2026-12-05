@@ -20,7 +20,7 @@ if pd is not None:
 
     from forecast_model.contribution import feature_groups, paired_bootstrap
     from forecast_model.data import CUTOFFS, START, TEST_START, VAL_START, split
-    from forecast_model.market_model import fit_pool, market_model_test, pool_probs
+    from forecast_model.market_model import fit_pool, market_model_test, pool_probs, weights_by_month
     from forecast_model.evaluation import score
     from forecast_model.features import build_features, uncertainty_features
     from forecast_model.uncertainty import (EMBARGO_DAYS, integer_prob, out_of_fold, predict_sigma,
@@ -157,6 +157,7 @@ def synthetic_events(days: int, informative: bool, seed: int = 0) -> "pd.DataFra
         market, model = np.exp(market_part), np.exp(weather)
         for i in range(6):
             rows.append({"event_ticker": f"E{day}", "date": date, "won": int(i == winner),
+                         "station_id": ("nyc_central_park", "miami_international")[day % 2],
                          "market_p": market[i] / market.sum(), "model_p": model[i] / model.sum()})
     return pd.DataFrame(rows)
 
@@ -176,11 +177,22 @@ class MarketModelTests(unittest.TestCase):
         self.assertAlmostEqual(noise[1], 0.0, delta=0.1)
 
     def test_holdout_comparison_detects_useful_weather(self):
-        r = market_model_test(synthetic_events(600, informative=True, seed=3), "model_p", "2026-06-01")
+        events = synthetic_events(600, informative=True, seed=3)
+        events["sigma"] = np.random.default_rng(5).uniform(1, 3, len(events))
+        r = market_model_test(events, "model_p", "sigma", "2026-06-01")
         self.assertEqual(r["tune_events"] + r["holdout_events"], 600)
         first = r["significance"][0]
         self.assertEqual((first["a"], first["b"]), ("market_weather", "market_recalibrated"))
         self.assertGreater(first["ci_low"], 0)
+        self.assertEqual([row["slice"] for row in r["by_uncertainty"]], ["low σ", "middle σ", "high σ"])
+        self.assertEqual(sum(row["weather_vs_recalibrated"]["n"] for row in r["by_uncertainty"]), r["holdout_events"])
+
+    def test_monthly_fit_finds_an_underconfident_market(self):
+        m = synthetic_events(120, informative=True, seed=6)
+        # Flatten the market: its prices are the truth's square root, so the right weight is ~2.
+        m["market_p"] = np.sqrt(m.market_p) / np.sqrt(m.market_p).groupby(m.event_ticker).transform("sum")
+        for row in weights_by_month(m, "model_p"):
+            self.assertGreater(row["market_weight_alone"], 1.2)
 
 
 @unittest.skipIf(pd is None, "analysis packages not installed")
