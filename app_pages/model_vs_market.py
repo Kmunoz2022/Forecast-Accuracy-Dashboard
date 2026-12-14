@@ -177,6 +177,36 @@ else:
     )
 
 
+# --- Sharpened Kalshi (Model 4) ----------------------------------------------
+
+# Model 4 holdout results from src/evaluate_models.py (outputs/ is not deployed):
+# daily highs, Jun–Dec 2026, 11 AM cutoff.
+log_loss_stats = [
+    ("Kalshi", "1.244", "≈29% on the winner"),
+    ("Sharpened Kalshi", "1.234", "Kalshi's prices, made slightly more confident"),
+    ("Our weather model", "1.432", "≈24% on the winner"),
+]
+log_loss_html = "".join(
+    f'<div><dt>{name}</dt><dd class="display">{atm.render_readout(value)}</dd><p>{note}</p></div>'
+    for name, value, note in log_loss_stats
+)
+st.html(
+    f"""
+<section class="deck-card report-glass enter" style="--delay:200ms;margin-top:24px">
+  <h2 style="font-size:28px">Who put the most chance on the winner?</h2>
+  <p style="margin-top:8px;font-size:14px;color:var(--muted)">
+    Log loss scores the chance each forecast gave the bracket that actually won. Lower is better, and a confident wrong pick costs the most.
+    Daily highs, Jun–Dec 2026, 11 AM cutoff.
+  </p>
+  <dl class="score-line day-stats">{log_loss_html}</dl>
+  <p style="margin-top:14px;font-size:14px;color:var(--muted)">
+    At midnight: 1.110, 1.103 and 1.285. Sharpening helps a little, but it is not yet proven (p = 0.14 at 11 AM).
+  </p>
+</section>
+"""
+)
+
+
 # --- Calibration callout -----------------------------------------------------
 
 coverage = model["coverage_80"]
