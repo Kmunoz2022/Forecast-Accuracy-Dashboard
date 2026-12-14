@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime
 from math import ceil
+from pathlib import Path
+from zoneinfo import ZoneInfo
 
+import pandas as pd
 import streamlit as st
 
 from app_pages import _atmosphere as atm
@@ -182,9 +185,9 @@ else:
 # Model 4 holdout results from src/evaluate_models.py (outputs/ is not deployed):
 # daily highs, Jun–Dec 2026, 11 AM cutoff.
 log_loss_stats = [
-    ("Kalshi", "1.244", "≈29% on the winner"),
-    ("Sharpened Kalshi", "1.234", "Kalshi's prices, made slightly more confident"),
-    ("Our weather model", "1.432", "≈24% on the winner"),
+    ("Kalshi", "1.239", "≈29% on the winner"),
+    ("Sharpened Kalshi", "1.229", "Kalshi's prices, made slightly more confident"),
+    ("Our weather model", "1.433", "≈24% on the winner"),
 ]
 log_loss_html = "".join(
     f'<div><dt>{name}</dt><dd class="display">{atm.render_readout(value)}</dd><p>{note}</p></div>'
@@ -200,7 +203,7 @@ st.html(
   </p>
   <dl class="score-line day-stats">{log_loss_html}</dl>
   <p style="margin-top:14px;font-size:14px;color:var(--muted)">
-    At midnight: 1.110, 1.103 and 1.285. Sharpening helps a little, but it is not yet proven (p = 0.14 at 11 AM).
+    At midnight: 1.102, 1.095 and 1.286. Sharpening helps a little: clearly at midnight (p = 0.04), not yet proven at 11 AM (p = 0.12).
   </p>
 </section>
 """
@@ -211,6 +214,51 @@ st.html(
 
 coverage = model["coverage_80"]
 st.caption(f"The model’s 80% prediction interval contained {coverage:.1%} of observed daily {metric}s in the test period.")
+
+
+# --- Today's live call -------------------------------------------------------
+
+# Saved each evening by src/predict_live.py: daily highs at the midnight cutoff, never overwritten.
+LIVE = Path("data/live")
+live_station = atm.station_by_id(atm.load_stations(), st.session_state["atm_station"])
+live_tz = ZoneInfo(live_station.timezone)
+live_today = datetime.now(live_tz).date().isoformat()
+live = pd.read_csv(LIVE / "predictions.csv") if (LIVE / "predictions.csv").exists() else pd.DataFrame()
+if not live.empty:
+    live = live[(live.station_id == live_station.id) & (live.date == live_today) & (live.cutoff == "midnight")]
+if not live.empty:
+    call = live.iloc[0]
+    brackets = pd.read_csv(LIVE / "brackets.csv")
+    brackets = brackets[(brackets.station_id == live_station.id) & (brackets.date == live_today)
+                        & (brackets.cutoff == "midnight")]
+    actual = "Pending" if pd.isna(call.actual_high) else f"{call.actual_high:.0f}°"
+    call_stats = [
+        ("Predicted high", f"{call.mu:.1f}°", f"80% range {call.low_80:.0f}–{call.high_80:.0f}°F"),
+        ("Actual high", actual, "Kalshi settles the morning after" if actual == "Pending" else "Kalshi settled value"),
+    ]
+    if not brackets.empty:
+        top = brackets.loc[brackets.model_p.idxmax()]
+        call_stats.insert(1, ("Our top bracket", top.bracket, f"{top.model_p:.0%} chance"))
+    call_html = "".join(
+        f'<div><dt>{name}</dt><dd class="display">{atm.render_readout(value)}</dd><p>{note}</p></div>'
+        for name, value, note in call_stats
+    )
+    made_at = datetime.fromisoformat(call.made_at_utc).astimezone(live_tz)
+    timing = f"Made {made_at:%b} {made_at.day}, {made_at:%I:%M %p}".replace(" 0", " ")
+    if not bool(call.made_before_day):
+        timing += ", after the day began, using only forecasts published by midnight"
+    st.html(
+        f"""
+<section class="deck-card report-glass enter" style="margin-top:40px">
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+    <h2 style="font-size:28px">Our call for today: {CITY.get(live_station.id, live_station.city)}</h2>
+    <span style="font-family:var(--font-mono);font-size:14px;margin-left:auto">{date.fromisoformat(live_today):%a, %b} {date.fromisoformat(live_today).day}</span>
+  </div>
+  <dl class="score-line day-stats">{call_html}</dl>
+  <p style="margin-top:14px;font-size:14px;color:var(--muted)">{timing}. Ridge regression with Model 3 uncertainty, midnight cutoff.</p>
+</section>
+"""
+    )
 
 
 # --- Past-day lookup ---------------------------------------------------------
