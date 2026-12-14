@@ -11,6 +11,8 @@ Each run:
    before 2026) and predicts tomorrow at the 11 AM and midnight cutoffs.
 3. Saves the prediction and the chance of each Kalshi bracket. Saved predictions are never
    overwritten, so the files show what the model said before each day happened.
+   A day can be predicted late with --date, using only what was published by each cutoff;
+   `made_before_day` is then False and the report marks it.
 4. For earlier days that have settled, fills in the winning bracket and Kalshi's prices at
    each cutoff (raw, and sharpened with Model 4's weight), then prints how each side did.
 
@@ -42,6 +44,7 @@ from forecast_model.models import candidates, fit_family
 from forecast_model.uncertainty import fit_sigma
 from weather_pipeline.config import load_stations
 from weather_pipeline.kalshi import MONTHS, KalshiClient, load_mappings
+from weather_pipeline.windows import standard_day
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -133,7 +136,10 @@ def market_weights() -> dict[str, float]:
 
 
 def read(path: Path) -> pd.DataFrame:
-    return pd.read_csv(path) if path.exists() else pd.DataFrame()
+    frame = pd.read_csv(path) if path.exists() else pd.DataFrame()
+    if path.name == "predictions.csv" and not frame.empty and "made_before_day" not in frame:
+        frame["made_before_day"] = True  # every prediction before this column existed was on time
+    return frame
 
 
 def save_prediction(stations, mappings, client: KalshiClient, target: date) -> None:
@@ -150,7 +156,9 @@ def save_prediction(stations, mappings, client: KalshiClient, target: date) -> N
             row = frame[frame.station_id == mapping.station.station_id]
             if row.empty or row.mu.isna().any():
                 continue
-            new_predictions.append(row.assign(made_at_utc=made_at, actual_high=np.nan))
+            day_start = standard_day(target, mapping.station.timezone).start
+            new_predictions.append(row.assign(made_at_utc=made_at, actual_high=np.nan,
+                                              made_before_day=datetime.fromisoformat(made_at) < day_start))
             if markets.empty:
                 continue
             chances = add_model_probs(markets, "model_p", [row.mu.iloc[0]] * len(markets),
@@ -209,6 +217,8 @@ def report() -> None:
             if not event.empty:
                 ours = event.loc[event.model_p.idxmax()]
                 line += f" | our pick {ours.bracket} {ours.model_p:.0%}"
+            if not r.made_before_day:
+                line += " | made after the day began"
             if pd.notna(r.actual_high):
                 line += f" | actual {r.actual_high:.0f}°F, missed by {abs(r.mu - r.actual_high):.1f}°F"
             if not event.empty and event.won.notna().all() and event.kalshi_p.notna().all():
